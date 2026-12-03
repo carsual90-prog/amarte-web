@@ -8,3 +8,8 @@ Las páginas llevan la indicación `noindex` para que los buscadores no la muest
 
 - Sitio estático: HTML, CSS y JavaScript, sin dependencias externas (las tipografías van incluidas en `fuentes/`, licencia SIL OFL 1.1).
 - Para verlo en una computadora basta con abrir `index.html`.
+
+## Derechos
+
+© 2026 Arquidiócesis de Morelia · Am-arte. **Todos los derechos reservados.** Ver [LICENSE](LICENSE).
+El repositorio es público solo porque GitHub Pages lo requiere; eso no autoriza a copiar ni reutilizar su contenido.
