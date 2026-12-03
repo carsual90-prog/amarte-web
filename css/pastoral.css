@@ -1,0 +1,119 @@
+/* Página "Nuestra pastoral": misma paleta y tipografía que el resto del sitio */
+.np-banda{max-width:1240px;margin:0 auto;padding:clamp(56px,7vw,96px) 24px}
+.np-oscura{background:#121A36;color:#FFFFFF}
+.np-oscura a:not(.btn){color:#F2D9A6}
+.np-crema{background:#F3EDE3}
+.np-dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,5vw,64px);align-items:start}
+.np-dos--foto{align-items:center}
+.np-col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.np-col p,.np-encabezado p{margin:0;font-size:17px;line-height:1.7}
+.np-banda h2,.np-hero h1{margin:0;font-size:clamp(36px,4vw,52px);line-height:1.05}
+.np-banda h3{margin:8px 0 0;font-size:26px}
+.np-oscura .np-col p{color:#DAD5DF}
+
+/* Portada de la página */
+.np-hero{background:#1B2A55;color:#FFFFFF;border-bottom:3px solid #B8862F}
+.np-hero__in{max-width:1240px;margin:0 auto;padding:clamp(48px,6vw,88px) 24px 32px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.np-hero h1{font-size:clamp(44px,6vw,72px);color:#FFFFFF}
+.np-hero__txt{display:flex;flex-direction:column;gap:18px}
+.np-lead{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.65;color:#DCE3F5;max-width:620px}
+.np-cita{margin:0;font-family:'Cormorant Garamond','Cormorant respaldo',Georgia,serif;font-size:clamp(24px,2.4vw,30px);font-style:italic;color:#F2D9A6}
+.np-cita span{font-family:Inter,sans-serif;font-style:normal;font-size:14px;color:#B9C3E0;white-space:nowrap}
+.np-cita--sola{color:#1B2A55}.np-cita--sola span{color:#5C5664}
+.np-acciones{display:flex;flex-wrap:wrap;gap:12px;padding-top:6px}
+.np-hero .btn{background:#F2D9A6;color:#1B2A55}
+.np-hero .btn--claro{background:transparent;color:#FFFFFF;border:2px solid #F2D9A6}
+.np-hero__logo{width:min(100%,360px);height:auto;justify-self:center;filter:drop-shadow(0 18px 40px rgba(0,0,0,.35))}
+.np-ejes__tit{max-width:1240px;margin:0 auto;padding:0 24px 12px;color:#B9C3E0;font-size:14px}
+.np-ejes{max-width:1240px;margin:0 auto;padding:0 24px 48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.np-ejes div{border-top:2px solid #B8862F;padding-top:14px}
+.np-ejes dt{font-family:'Cormorant Garamond','Cormorant respaldo',Georgia,serif;font-size:30px;font-weight:600;color:#F2D9A6}
+.np-ejes dd{margin:4px 0 0;color:#DCE3F5;line-height:1.55}
+
+/* Índice de la página */
+.np-indice{position:sticky;top:72px;z-index:5;display:flex;gap:6px;padding:10px max(24px,calc((100% - 1192px)/2));background:#FBF8F3;border-bottom:1px solid #E6DFD3;overflow-x:auto;scrollbar-width:thin}
+.np-indice a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#1B2A55}
+.np-indice a:hover{background:#EDE6DA}
+@media (max-width:900px){.np-indice{position:static}}
+[id]{scroll-margin-top:140px}
+
+/* Listas y tarjetas */
+.np-lista{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.np-lista li{padding:12px 16px;background:#FFFFFF;border:1px solid #E6DFD3;border-radius:14px;line-height:1.5}
+.np-lista--simple li{padding:6px 0 6px 18px;background:none;border:0;border-radius:0;position:relative}
+.np-lista--simple li::before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:50%;background:#B8862F}
+.np-lista--claro li{background:transparent;border-color:#34406A;color:#E6E2EA}
+.np-fuente{font-size:14px!important;color:#5C5664}
+.np-encabezado{display:flex;flex-direction:column;gap:14px;max-width:780px;margin-bottom:32px}
+.np-tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.np-tarjeta{background:#FFFFFF;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.np-tarjeta h3{margin:0}
+.np-tarjeta p{margin:0;line-height:1.65;color:#45404D}
+.np-tarjeta .btn{align-self:flex-start;margin-top:auto}
+.np-btn-oro{background:#F2D9A6;color:#1B2A55;align-self:flex-start}
+
+/* Boleto de pasaje */
+.np-boleto{margin:0;align-self:center;background:#FBF8F3;color:#1E1B26;border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;gap:6px;position:relative;
+  background-image:radial-gradient(circle at 0 50%,#121A36 14px,transparent 15px),radial-gradient(circle at 100% 50%,#121A36 14px,transparent 15px)}
+.np-boleto__ruta{margin:0;font-weight:600;color:#1B2A55;font-size:18px}
+.np-boleto__monto{margin:0;font-family:'Cormorant Garamond','Cormorant respaldo',Georgia,serif;font-size:clamp(56px,7vw,84px);font-weight:700;line-height:1;color:#1B2A55}
+.np-boleto figcaption{color:#5C5664;font-size:14px;line-height:1.55;border-top:2px dashed #D9CFBF;padding-top:12px;margin-top:6px}
+
+/* Foto de obra */
+.np-foto{margin:0}
+.np-foto img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:22px}
+.np-foto figcaption{margin-top:10px;color:#5C5664;font-size:14px}
+
+/* Pasos y acordeón */
+.np-pasos{margin:0 0 28px;padding:0;list-style:none;counter-reset:paso;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.np-pasos li{counter-increment:paso;background:#FFFFFF;border:1px solid #E6DFD3;border-radius:18px;padding:22px 22px 22px 70px;position:relative;line-height:1.6}
+.np-pasos li::before{content:counter(paso);position:absolute;left:20px;top:18px;width:36px;height:36px;border-radius:50%;background:#1B2A55;color:#FFFFFF;font-weight:600;display:flex;align-items:center;justify-content:center}
+.np-pasos--claro{grid-template-columns:1fr}
+.np-pasos--claro li{background:transparent;border-color:#34406A;color:#E6E2EA}
+.np-pasos--claro li::before{background:#F2D9A6;color:#1B2A55}
+.np-acordeon{display:flex;flex-direction:column;gap:10px;margin-bottom:24px}
+.np-acordeon details{background:#FFFFFF;border:1px solid #E6DFD3;border-radius:16px;padding:0 20px}
+.np-acordeon summary{cursor:pointer;min-height:56px;display:flex;align-items:center;font-weight:600;font-size:17px;color:#1B2A55}
+.np-acordeon details[open]{padding-bottom:16px}
+.np-acordeon li{line-height:1.6}
+.np-nota{margin:0 0 16px;color:#45404D;line-height:1.65;max-width:780px}
+
+/* Formulario */
+.np-form{background:#FFFFFF;border-radius:22px;padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;gap:12px;min-width:0}
+.np-form__fila{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.np-form textarea{resize:vertical}
+.np-opciones{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.np-opciones legend{font-weight:500;font-size:14px;margin-bottom:6px;padding:0}
+.np-opciones label,.np-consentimiento{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:10px 0;line-height:1.45;cursor:pointer}
+.np-opciones input,.np-consentimiento input{width:22px;height:22px;margin:0;flex:none;accent-color:#1B2A55}
+.np-opciones[aria-invalid="true"] legend,.np-consentimiento[data-invalido] span{color:#B42318}
+.np-consentimiento{font-size:14px;color:#45404D}
+.np-estado{margin:0;font-size:15px;color:#1B2A55;min-height:1em;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+@media (max-width:760px){
+  .np-hero__in{grid-template-columns:1fr}
+  .np-hero__logo{width:min(60%,240px)}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.np-equipo{margin-top:clamp(32px,5vw,56px)}
+.np-equipo img{max-height:none;object-fit:contain}
+
+/* Revisión: así acompañamos, obras, arte con causa */
+.np-ejes__nota{max-width:1240px;margin:-28px auto 0;padding:0 24px 48px;font-size:14px;color:#B9C3E0}
+.np-ejes__nota a{color:#F2D9A6}
+.np-destacado{font-family:'Cormorant Garamond','Cormorant respaldo',serif;font-size:clamp(24px,3vw,30px)!important;line-height:1.3!important;color:#F2D9A6!important}
+.np-obras{display:flex;flex-direction:column;gap:clamp(40px,6vw,72px)}
+.np-obra{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(28px,4vw,56px);align-items:center}
+.np-obra__fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.np-obra h3{margin:0;font-size:clamp(26px,3vw,32px)}
+.np-obra__datos{margin:0;display:flex;flex-direction:column;gap:14px}
+.np-obra__datos dt{font-weight:600;color:#1B2A55;font-size:15px}
+.np-obra__datos dd{margin:2px 0 0;line-height:1.65;color:#45404D}
+.np-obra__gracias{font-style:italic;color:#5C5664!important;font-size:15px!important}
+.np-dos__lado{display:flex;flex-direction:column;gap:16px}
+.np-tarjeta--borde{border:1px solid #E6DFD3}
+.np-obra__antesdespues{display:flex;flex-direction:column;gap:10px}
+.np-obra__antesdespues .np-obra__fotos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.np-obra__antesdespues .np-foto img{max-height:none;border-radius:12px}
+.np-obra__antesdespues figcaption{font-size:13px}
+.np-obra__aviso{margin:0;font-size:13px;color:#5C5664;line-height:1.5}

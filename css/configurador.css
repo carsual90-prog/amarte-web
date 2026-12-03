@@ -1,0 +1,65 @@
+/* Am-arte · Arma tu cuadro */
+.cfg{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.cfg__vista{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px;position:sticky;top:84px}
+@media (max-width:980px){.cfg__vista{position:static}}
+.cfg__ops{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:22px;background:#FFFFFF;border:1px solid #E6DFD3;border-radius:22px;padding:24px}
+.cfg fieldset{border:0;margin:0;padding:0;min-width:0;display:flex;flex-direction:column;gap:10px}
+.cfg legend{font-family:'Cormorant Garamond','Cormorant respaldo',Georgia,serif;font-size:26px;font-weight:600;padding:0;margin-bottom:6px}
+.pared{border-radius:22px;min-height:min(560px,105vw);padding:36px 16px 28px;display:flex;align-items:center;justify-content:center;transition:background-color .2s}
+.capa-marco{display:inline-block;line-height:0;border-style:solid;border-width:0;box-shadow:8px 14px 26px rgba(0,0,0,.32)}
+.capa-ml{display:block;line-height:0;border-style:solid;border-width:0}
+.capa-img{display:block}
+#capa-img{display:block;background:#1E1B26}
+.miniaturas{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;max-height:252px;overflow:auto;overscroll-behavior:contain;padding:2px}
+.miniatura{position:relative;display:block;cursor:pointer;border-radius:6px;padding:3px;background:#EDE6DA}
+.miniatura input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.miniatura img{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;background:#1E1B26}
+.miniatura:has(input:checked){background:#B8862F}
+.miniatura:has(input:focus-visible){outline:3px solid #1B2A55;outline-offset:2px}
+.opciones-fila{display:flex;flex-wrap:wrap;gap:8px}
+.opciones-col{display:flex;flex-direction:column;gap:8px}
+.op{position:relative;display:flex;align-items:center;gap:10px;cursor:pointer;border-radius:12px;padding:10px 14px;min-height:44px;font-weight:600;background:#FFFFFF;color:#1E1B26;border:2px solid #D9CFBF}
+.op input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.op:has(input:checked){border-color:#1B2A55;background:#F3EDE3}
+.op:has(input:focus-visible){outline:3px solid #B8862F;outline-offset:3px}
+.op small{display:block;font-size:12px;font-weight:400;color:#5C5664}
+.op .muestra{flex-shrink:0;width:44px;height:44px;border-radius:4px;background:#E9E1D3}
+.op .muestra-ml{flex-shrink:0;width:18px;height:18px;border-radius:4px;border:1px solid #A89C88}
+.grupo{margin:8px 0 0;font-size:14px;font-weight:600;color:#5C5664}
+.pared-op{width:44px;height:44px;border-radius:50%;padding:0;border:3px solid #FFFFFF;box-shadow:0 0 0 1px #C9BFAF}
+.pared-op:has(input:checked){border-color:#1B2A55}
+.nota{margin:0;font-size:13px;color:#5C5664}
+.sub{margin:0 0 6px;font-size:14px;font-weight:600;color:#5C5664}
+.aviso{margin:0;font-size:14px;color:#5C5664;background:#F3EDE3;border-radius:12px;padding:12px 14px}
+.resumen{border-top:1px solid #E6DFD3;padding-top:20px;display:flex;flex-direction:column;gap:12px}
+.resumen dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}
+.resumen dt{color:#5C5664}
+.resumen dd{margin:0;font-weight:600;text-align:right}
+.num{font-variant-numeric:tabular-nums}
+/* Moldura de perfil: cuatro piezas cortadas a 45°, sombra interior y bisel */
+.capa-marco{position:relative}
+.capa-ml{position:relative;z-index:1}
+.piezas{position:absolute;inset:0}
+.piezas i{display:block}
+.sombra{position:absolute;z-index:2;pointer-events:none}
+.etiqueta{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;background:#EDE6DA;color:#5C5664;vertical-align:1px}
+.etiqueta--real{background:#1B2A55;color:#FFFFFF}
+.btn--apagado{background:#B9B3C0;color:#FFFFFF;cursor:not-allowed}
+/* Vista previa compacta en celular */
+.mini{position:fixed;z-index:20;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;pointer-events:none}
+.mini__btn{pointer-events:auto;display:flex;align-items:center;gap:12px;min-height:72px;padding:8px 18px 8px 8px;border:0;border-radius:18px;background:#1B2A55;color:#FFFFFF;font:inherit;text-align:left;cursor:pointer;box-shadow:0 10px 28px rgba(27,42,85,.35)}
+.mini__btn:focus-visible{outline:3px solid #D9AE5C;outline-offset:3px}
+.mini__cuadro{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:12px;background:#EEEBE5;overflow:hidden;flex-shrink:0}
+.mini__txt{display:flex;flex-direction:column;gap:2px;font-size:13px;color:#E6DFD3}
+.mini__txt strong{font-size:16px;color:#FFFFFF}
+.vf{border:0;border-radius:20px;padding:0;width:min(94vw,640px);max-height:92vh;background:#FBF8F3}
+.vf::backdrop{background:rgba(20,18,26,.6)}
+.vf__in{display:flex;flex-direction:column;gap:14px;padding:18px}
+.vf__cab{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.vf__cab h2{margin:0;font-size:26px}
+.vf__cerrar{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #1B2A55;background:#FFFFFF;color:#1B2A55;font:inherit;font-weight:600;cursor:pointer}
+.vf__cuadro{display:flex;align-items:center;justify-content:center;border-radius:14px;padding:28px 12px;min-height:240px}
+@media (min-width:981px){.mini{display:none}}
+.con-mini main{padding-bottom:128px!important}
+/* Evitar saltos mientras se arma la vista previa */
+.cfg:not(.listo){visibility:hidden;min-height:100vh}

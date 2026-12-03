@@ -1,0 +1,13 @@
+/* Tipografías incluidas en el sitio (licencia SIL Open Font License 1.1, ver fuentes/LICENCIA-OFL.txt).
+   Solo el juego latino, suficiente para el español. */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(../fuentes/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(../fuentes/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(../fuentes/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(../fuentes/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(../fuentes/cormorant-garamond-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url(../fuentes/cormorant-garamond-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(../fuentes/cormorant-garamond-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:swap;src:url(../fuentes/cormorant-garamond-latin-600-italic.woff2) format('woff2')}
+/* Respaldos con medidas parecidas, para que el texto no salte mientras llegan las fuentes */
+@font-face{font-family:'Inter respaldo';src:local('Arial'),local('Helvetica');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:'Cormorant respaldo';src:local('Georgia'),local('Times New Roman');size-adjust:88%;ascent-override:100%;descent-override:30%;line-gap-override:0%}

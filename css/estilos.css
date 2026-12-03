@@ -1,0 +1,86 @@
+/* Am-arte · estilos comunes */
+html{-webkit-text-size-adjust:100%;touch-action:manipulation;-webkit-tap-highlight-color:rgba(27,42,85,.15)}
+body{margin:0;background:#FBF8F3;color:#1E1B26;font-family:Inter,'Inter respaldo',system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+img{max-width:100%}
+:focus-visible{outline:3px solid #B8862F;outline-offset:3px}
+[id]{scroll-margin-top:96px}
+a{color:#1B2A55}a:hover{color:#1E1B26}
+h1,h2,h3{font-family:'Cormorant Garamond','Cormorant respaldo',Georgia,serif;font-weight:600;text-wrap:balance}
+input,textarea,select,button{font:inherit}
+a[style*="999px"]:hover,button:hover{filter:brightness(1.08)}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:#1B2A55;color:#FFFFFF;padding:12px 18px;border-radius:999px;font-weight:600}
+.skip:focus{top:12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.hero-img{background:#2A2433 url(../img/sitio/portada-IMA001.webp) center/cover no-repeat}
+
+/* Encabezado */
+.cab{position:sticky;top:0;z-index:20;background:#FBF8F3;border-bottom:1px solid #E6DFD3}
+.cab__in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:#1E1B26}
+.marca__a{width:46px;height:46px;border-radius:50%;border:2px solid #B8862F;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond','Cormorant respaldo',serif;font-size:28px;font-weight:700;color:#1B2A55}
+.marca__t{display:flex;flex-direction:column;line-height:1}
+.marca__n{font-family:'Cormorant Garamond','Cormorant respaldo',serif;font-size:30px;font-weight:700;font-style:italic;color:#1B2A55}
+.marca__n span{color:#A7782A}
+.marca__l{font-size:11px;color:#5C5664;letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
+.menu{display:flex;align-items:center;gap:4px 22px;font-size:15px;font-weight:500}
+.menu a{color:#1E1B26;text-decoration:none;padding:12px 0}
+.menu a[aria-current="page"]{color:#1B2A55;text-decoration:underline;text-underline-offset:6px}
+.cab__cta{background:#1B2A55;color:#FFFFFF!important;text-decoration:none;padding:12px 20px!important;border-radius:999px;font-weight:600;white-space:nowrap}
+.menu-btn{display:none;min-width:44px;min-height:44px;border:1px solid #CFC5B5;border-radius:12px;background:#FFFFFF;cursor:pointer;align-items:center;justify-content:center}
+@media (max-width:1080px){
+  .menu-btn{display:inline-flex}
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;background:#FBF8F3;border-bottom:1px solid #E6DFD3;flex-direction:column;align-items:stretch;padding:8px 20px 16px;gap:0}
+  .menu.abierto{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid #EFE8DC}
+  .cab__cta{text-align:center;margin-top:10px}
+}
+
+/* Pie */
+.pie{background:#121A36;color:#DAD5DF}
+.pie__in{max-width:1240px;margin:0 auto;padding:44px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;font-size:14px;line-height:1.6}
+.pie a{color:#FFFFFF;display:inline-block;padding:11px 0}
+.pie nav{display:flex;gap:4px 20px;flex-wrap:wrap;align-items:flex-start}
+
+/* Documentos legales */
+.doc{max-width:760px;margin:0 auto;padding:44px 20px 88px}
+.doc p,.doc li{line-height:1.7;color:#2E2A35}
+.doc h2{font-size:28px;margin:36px 0 8px}
+.doc ul{padding-left:22px;margin:8px 0}
+.doc li{margin:4px 0}
+
+/* Formularios */
+.campo{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:14px}
+.campo input,.campo select,.campo textarea{padding:14px;border:1px solid #C9BFAF;border-radius:12px;background:#FFFFFF;color:#1E1B26;min-height:48px;font-size:16px}
+.campo input[aria-invalid="true"]{border-color:#B42318;box-shadow:0 0 0 1px #B42318}
+.error{color:#B42318;font-size:13px;font-weight:500;min-height:1em}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;text-align:center;padding:16px 24px;border-radius:999px;font-weight:600;font-size:16px;background:#1B2A55;color:#FFFFFF}
+.btn--claro{background:#FFFFFF;color:#1B2A55;border:2px solid #1B2A55}
+
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+dialog::backdrop{background:rgba(18,26,54,.82)}
+/* que el encabezado fijo no tape el elemento enfocado */
+a,button,input,select,textarea,label{scroll-margin-top:96px;scroll-margin-bottom:24px}
+[hidden]{display:none!important}
+#contacto a[href^="tel:"],#contacto a[href^="mailto:"],#contacto a[href*="wa.me"],#contacto a[href*="facebook"]{display:inline-block;padding:10px 0}
+/* Vista ampliada del catálogo: la obra completa, sin recortes */
+.btn-ampliar{display:block;width:100%;margin-top:10px;min-height:44px;border:0;border-radius:8px;background:#F3EDE3;color:#1E1B26;font:inherit;font-weight:600;cursor:pointer}
+.btn-ampliar:focus-visible,.visor button:focus-visible,.visor__area:focus-visible{outline:3px solid #D9AE5C;outline-offset:2px}
+.visor{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#14121A;color:#FFFFFF}
+.visor[open]{display:flex;flex-direction:column}
+.visor::backdrop{background:#14121A}
+.visor__barra{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;flex-wrap:wrap}
+.visor__titulo{font-weight:600}
+.visor__botones{display:flex;gap:8px}
+.visor button{min-width:44px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #5C5664;background:#24212C;color:#FFFFFF;font:inherit;font-size:18px;font-weight:600;cursor:pointer}
+.visor button:disabled{opacity:.4;cursor:default}
+.visor__area{flex:1;overflow:auto;display:grid;place-items:center;overscroll-behavior:contain;touch-action:pan-x pan-y pinch-zoom}
+.visor__area img{display:block;max-width:none;height:auto}
+.fallo-carga{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:12px 0 20px;padding:20px 22px;border-radius:16px;background:#FFF4E5;border:1px solid #E8C48A;color:#1E1B26;line-height:1.6}
+.fallo-carga p{margin:0}
+#rejilla:empty{min-height:150vh}
+
+/* Protección de imágenes del catálogo: ver js/sitio.js */
+img[src*="img/catalogo/"]{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.imgs-veladas img[src*="img/catalogo/"]{filter:blur(28px) brightness(.7);transition:filter .15s}
+@media print{img[src*="img/catalogo/"]{visibility:hidden!important}}

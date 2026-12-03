@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Catálogo de arte sacro · Am-arte</title>
+<meta name="description" content="Más de 290 imágenes de arte sacro para imprimir en canvas: Jesucristo, Virgen María, santos, Vía Crucis y más. Busca por nombre o clave.">
+<meta name="theme-color" content="#1B2A55">
+<!-- Cuando exista el dominio definitivo, cambia TU-DOMINIO en canonical, og:url y og:image (deben ser direcciones absolutas). -->
+<link rel="canonical" href="https://carsual90-prog.github.io/amarte-web/catalogo.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Am-arte · Arte que inspira">
+<meta property="og:title" content="Catálogo de arte sacro · Am-arte">
+<meta property="og:description" content="Más de 290 imágenes de arte sacro para imprimir en canvas: Jesucristo, Virgen María, santos, Vía Crucis y más. Busca por nombre o clave.">
+<meta property="og:url" content="https://carsual90-prog.github.io/amarte-web/catalogo.html">
+<meta property="og:image" content="https://carsual90-prog.github.io/amarte-web/img/sitio/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/sitio/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fuentes.css">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="skip" href="#buscar">Saltar al buscador</a>
+<header class="cab">
+<div class="cab__in">
+<a class="marca" href="index.html">
+<span class="marca__a" aria-hidden="true">A</span>
+<span class="marca__t"><strong class="marca__n" translate="no">Am-<span>arte</span></strong><span class="marca__l">Arte que inspira</span></span><span class="sr-only">, ir al inicio</span>
+</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A55" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="menu" class="menu" aria-label="Principal">
+<a href="index.html#causa">La causa</a>
+<a href="catalogo.html" aria-current="page">Catálogo</a>
+<a href="arma-tu-cuadro.html">Arma tu cuadro</a>
+<a href="index.html#participa">Colabora</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="index.html#contacto">Contacto</a>
+<a class="cab__cta" href="index.html#contacto">Pedir una imagen</a>
+</nav>
+</div>
+</header>
+<main id="contenido" style="max-width: 1240px; margin: 0 auto; padding: 40px 20px 72px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<h1 style="margin: 0; font-size: clamp(40px, 6vw, 64px); line-height: 1">Encuentra tu imagen</h1>
+<p style="margin: 0; color: #45404D; line-height: 1.6; font-size: 17px">Busca por nombre o clave. Toca una imagen para verla en grande, pedirla por WhatsApp o verla enmarcada. Si no ves la imagen que buscas, con gusto la incluimos para ti.</p>
+</div>
+<div class="campo" style="width: min(100%, 360px)"><label for="buscar">Buscar</label>
+<input id="buscar" type="search" name="buscar" autocomplete="off" spellcheck="false" placeholder="Ej. Guadalupe, San José, IMA021…" style="border-radius: 999px"></div>
+</div>
+<div role="group" aria-label="Colecciones" id="chips" style="display: flex; flex-wrap: wrap; gap: 8px"></div>
+<p id="conteo" aria-live="polite" style="margin: 0; color: #5C5664; font-size: 14px"></p>
+<div id="fallo-catalogo" class="fallo-carga" role="alert" hidden><p>No pudimos cargar el catálogo. Recarga la página; si el problema sigue, escríbenos y te enviamos las imágenes por WhatsApp.</p><a class="btn" href="https://wa.me/524433285677?text=Hola%2C%20no%20pude%20ver%20el%20cat%C3%A1logo%20de%20Am-arte%20en%20la%20p%C3%A1gina.%20%C2%BFMe%20pueden%20enviar%20las%20im%C3%A1genes%3F" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+<noscript><div class="fallo-carga"><p>Esta sección necesita JavaScript activado en tu navegador. También puedes pedir tu imagen por WhatsApp.</p><a class="btn" href="https://wa.me/524433285677?text=Hola%2C%20no%20pude%20ver%20el%20cat%C3%A1logo%20de%20Am-arte%20en%20la%20p%C3%A1gina.%20%C2%BFMe%20pueden%20enviar%20las%20im%C3%A1genes%3F">Escribir por WhatsApp</a></div></noscript>
+<ul id="rejilla" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr)); gap: 20px 14px"></ul>
+<div id="vacio" hidden style="padding: 40px 24px; text-align: center; background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 18px"><p style="margin: 0 0 12px; font-size: 18px">No encontramos esa imagen en el catálogo.</p><a data-wa="Hola, busco una imagen que no está en el catálogo." href="https://wa.me/524433285677" style="font-weight: 600">Pídela por WhatsApp y con gusto la incluimos</a></div>
+<button id="mas" type="button" class="btn" hidden style="align-self: center">Ver más imágenes</button>
+<section aria-label="Medidas, acabados y material" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin-top: 16px">
+<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 18px; padding: 24px"><h2 style="margin: 0 0 8px; font-size: 26px">Medidas</h2><p style="margin: 0; color: #45404D; line-height: 1.8">Carta: 21.59 × 27.94 cm<br>Mediana: 40 × 50 cm<br>Jumbo: 60 × 75 cm<br>Tamaño personalizado, hasta 120 cm de ancho</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 18px; padding: 24px"><h2 style="margin: 0 0 8px; font-size: 26px">Acabados</h2><p style="margin: 0; color: #45404D; line-height: 1.8">Bastidor<br>Bastidor con caja veneciana<br>Moldura, con o sin marialuisa<br>Marco con repujado en pan de oro</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 18px; padding: 24px"><h2 style="margin: 0 0 8px; font-size: 26px">Material</h2><p style="margin: 0; color: #45404D; line-height: 1.7">Tela canvas a base de poliéster y algodón, con textura similar a la de los óleos sobre lienzo y un fino acabado mate.<br><br>Vinil mate: una opción más económica.</p></div>
+</section>
+</main>
+
+<dialog id="ficha" aria-labelledby="ficha-titulo" style="border: 0; border-radius: 20px; padding: 0; width: min(94vw, 820px); max-height: 92vh; background: #FBF8F3; overscroll-behavior: contain">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; padding: 24px; position: relative">
+<button id="ficha-cerrar" type="button" aria-label="Cerrar" style="position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #E6DFD3; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E1B26" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<div style="flex: 1 1 280px; padding: 12px; background: #6B4E2E; box-shadow: inset 0 0 0 3px #B8862F; border-radius: 4px; align-self: flex-start"><img id="ficha-img" alt="" style="display: block; width: 100%; height: auto; max-height: 70vh; object-fit: contain; background: #1E1B26"><button id="ficha-ampliar" type="button" class="btn-ampliar">Ampliar para ver detalles</button></div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 14px; padding-top: 8px">
+<span id="ficha-meta" style="font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: #8A6420"></span>
+<h2 id="ficha-titulo" style="margin: 0; font-size: 38px; line-height: 1.05"></h2>
+<p style="margin: 0; color: #45404D; line-height: 1.6">Impresa en tela canvas con textura de óleo. Disponible en tamaño carta, mediana, jumbo o personalizado, en bastidor o enmarcada.</p>
+<p style="margin: 0; color: #45404D; line-height: 1.6">Precio: te lo confirmamos por WhatsApp según medida, material y acabado. Entrega en alrededor de una semana a partir del pago.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><a id="ficha-wa" class="btn" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a><a id="ficha-armar" class="btn btn--claro" href="arma-tu-cuadro.html">Verla enmarcada</a></div>
+<p style="margin: 0; font-size: 13px; color: #5C5664">Tu compra sostiene a la Pastoral Penitenciaria Católica de la Arquidiócesis de Morelia. Al enviar tu pedido aceptas nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a> y los <a href="terminos-de-venta.html">términos de venta</a>.</p>
+</div>
+</div>
+</dialog>
+<dialog id="visor" class="visor" aria-label="Imagen ampliada">
+<div class="visor__barra"><span id="visor-titulo" class="visor__titulo"></span><div class="visor__botones"><button id="visor-menos" type="button" aria-label="Alejar">−</button><button id="visor-mas" type="button" aria-label="Acercar">+</button><button id="visor-cerrar" type="button">Cerrar</button></div></div>
+<div id="visor-area" class="visor__area" tabindex="0" aria-label="Desplázate para recorrer la imagen"><img id="visor-img" alt=""></div>
+</dialog>
+<footer class="pie">
+<div class="pie__in">
+<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9AE5C">arte</span></strong><div style="font-size: 14px; color: #D9AE5C; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #B3ADBA">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #B3ADBA">© <span id="anio">2026</span> Arquidiócesis de Morelia</div></div></div>
+<nav aria-label="Pie de página">
+<a href="catalogo.html">Catálogo</a>
+<a href="arma-tu-cuadro.html">Arma tu cuadro</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+<a href="terminos-de-venta.html">Términos de venta</a>
+<a href="https://www.facebook.com/profile.php?id=61564878685552" rel="noopener" target="_blank">Facebook Am-arte</a>
+<a href="https://www.facebook.com/profile.php?id=61573542753715" rel="noopener" target="_blank">Facebook Pastoral</a>
+<a href="https://wa.me/524433285677" data-wa="Hola, quisiera información de Am-arte.">WhatsApp</a>
+</nav>
+</div>
+</footer>
+<script src="js/catalogo-datos.js"></script>
+<script src="js/sitio.js"></script>
+<script src="js/catalogo.js"></script>
+<script src="js/aviso-carga.js"></script>
+
+</body>
+</html>
