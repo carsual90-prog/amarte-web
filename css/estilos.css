@@ -84,3 +84,36 @@ a,button,input,select,textarea,label{scroll-margin-top:96px;scroll-margin-bottom
 img[src*="img/catalogo/"]{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .imgs-veladas img[src*="img/catalogo/"]{filter:blur(28px) brightness(.7);transition:filter .15s}
 @media print{img[src*="img/catalogo/"]{visibility:hidden!important}}
+
+/* "Leer más": detalle plegable (details/summary nativo, accesible con teclado y lector de pantalla) */
+details.mas{margin:12px 0 0}
+details.mas>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:16px;color:#1B2A55;border-bottom:1px solid currentColor;padding:4px 0}
+details.mas>summary::-webkit-details-marker{display:none}
+details.mas>summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+details.mas[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+details.mas>summary:hover{color:#8A6420}
+details.mas>summary:focus-visible{outline:3px solid #B8862F;outline-offset:4px;border-radius:2px}
+details.mas .mas__cerrar{display:none}
+details.mas[open] .mas__abrir{display:none}
+details.mas[open] .mas__cerrar{display:inline}
+details.mas>.mas__cuerpo{padding-top:14px;display:flex;flex-direction:column;gap:14px}
+details.mas>.mas__cuerpo>*{margin:0}
+details.mas--claro>summary{color:#F2D9A6}
+details.mas--claro>summary:hover{color:#FFFFFF}
+details.mas--titulo>summary{font-family:'Cormorant Garamond','Cormorant respaldo',serif;font-size:clamp(24px,2.6vw,30px);font-weight:600;border-bottom-width:2px}
+@media (prefers-reduced-motion:reduce){details.mas>summary::after{transition:none}}
+@media print{details.mas>.mas__cuerpo{display:flex!important}}
+details.mas--centro{align-self:center;text-align:center}
+details.mas--centro>.mas__cuerpo{text-align:left}
+
+/* Celular: páginas más cortas sin quitar contenido */
+@media (max-width: 640px){
+  main [style*="padding: 96px 24px"], main [style*="padding: 88px 24px"], main [style*="padding: 80px 24px"]{padding-top:56px!important;padding-bottom:56px!important}
+  .solo-amplio{display:none!important}
+  .causa-lista{gap:0!important}
+  .causa-lista>li{border:0!important;border-bottom:1px solid #3A3545!important;border-radius:0!important;padding:12px 2px!important}
+  .colabora-tarjetas{gap:12px!important}
+  .colabora-tarjetas>div{padding:20px!important;gap:6px!important}
+  .colabora-tarjetas h3{font-size:23px!important}
+
+}

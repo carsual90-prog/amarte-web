@@ -110,6 +110,11 @@ if (window.top !== window.self) {
     document.addEventListener('visibilitychange', function () { if (document.hidden) tapar(); else destapar(); });
   })();
 
+
+  /* Plegables marcados con mas--abierto-amplio: abiertos de entrada en pantallas amplias. */
+  if (window.matchMedia && window.matchMedia('(min-width: 900px)').matches) {
+    document.querySelectorAll('details.mas--abierto-amplio, details.mas--solo-movil').forEach(function (d) { d.open = true; });
+  }
   var anio = document.getElementById('anio');
   if (anio) anio.textContent = new Date().getFullYear();
 })();
