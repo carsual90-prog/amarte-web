@@ -151,3 +151,5 @@ details.mas--centro>.mas__cuerpo{text-align:left}
 [style*="background: #0B2A4C"] :is(h1,h2),[style*="background: #071D35"] :is(h1,h2),[style*="background:#0B2A4C"] :is(h1,h2),.np-oscura :is(h1,h2),.np-hero :is(h1,h2),.pie :is(h1,h2){color:inherit}
 .ilu{display:block;color:var(--azul);flex:none}
 .sobre-oscuro .ilu{color:#FFFFFF}
+.capitular-img{float:left;width:auto;height:128px;margin:6px 6px 0 -4px}
+@media(max-width:600px){.capitular-img{height:100px;margin-right:5px}}
