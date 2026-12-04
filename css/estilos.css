@@ -117,3 +117,17 @@ details.mas--centro>.mas__cuerpo{text-align:left}
   .colabora-tarjetas h3{font-size:23px!important}
 
 }
+
+/* Preguntas frecuentes */
+.faq{margin-top:clamp(48px,7vw,88px);max-width:860px}
+.faq h2{margin:0 0 20px;font-size:clamp(32px,4vw,44px)}
+.faq__lista{display:flex;flex-direction:column;gap:10px}
+.faq__item{background:#FFFFFF;border:1px solid #E6DFD3;border-radius:14px}
+.faq__item>summary{list-style:none;cursor:pointer;padding:16px 48px 16px 20px;font-weight:600;color:#1B2A55;position:relative;min-height:44px;line-height:1.4}
+.faq__item>summary::-webkit-details-marker{display:none}
+.faq__item>summary::after{content:"";position:absolute;right:22px;top:50%;width:9px;height:9px;border-right:2px solid #B8862F;border-bottom:2px solid #B8862F;transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq__item[open]>summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq__item>summary:focus-visible{outline:3px solid #B8862F;outline-offset:2px;border-radius:14px}
+.faq__item>p{margin:0;padding:0 20px 18px;line-height:1.65;color:#45404D}
+.faq__mas{margin:18px 0 0;color:#45404D}
+@media (prefers-reduced-motion:reduce){.faq__item>summary::after{transition:none}}
