@@ -87,3 +87,4 @@
 .grupo-mold>.opciones-col{padding:0 0 14px}
 @media (prefers-reduced-motion:reduce){.paso>summary::after,.grupo-mold>summary::after{transition:none}}
 .cfg__pared-ops{display:flex;flex-wrap:wrap;gap:10px}.cfg__pared-ops .cfg__ar{margin-top:0}
+.cfg__pared-nota{display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:14px;line-height:1.5;color:#4A433D}.cfg__pared-nota svg{flex:none;margin-top:2px;color:#A8741F}
