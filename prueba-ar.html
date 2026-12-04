@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-src 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ver en tu pared (prueba) · Am-arte</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Mira el cuadro que armaste en tu pared, a tamaño real, con la cámara de tu celular.">
+<meta name="theme-color" content="#1B2A55">
+<link rel="icon" href="img/sitio/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fuentes.css">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/ar.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="cab">
+<div class="cab__in">
+<a class="marca" href="index.html">
+<span class="marca__a" aria-hidden="true">A</span>
+<span class="marca__t"><strong class="marca__n" translate="no">Am-<span>arte</span></strong><span class="marca__l">Arte que inspira</span></span><span class="sr-only">, ir al inicio</span>
+</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A55" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="menu" class="menu" aria-label="Principal">
+<a href="index.html#causa">La causa</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="arma-tu-cuadro.html" aria-current="page">Arma tu cuadro</a>
+<a href="index.html#participa">Colabora</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="index.html#contacto">Contacto</a>
+<a class="cab__cta" href="index.html#contacto">Pedir una imagen</a>
+</nav>
+</div>
+</header>
+<main id="contenido" class="ar">
+<p class="ar__etiqueta">Prueba · cámara en vivo</p>
+<h1 id="ar-titulo">Ver en tu pared</h1>
+<p id="ar-datos" class="ar__datos"></p>
+<model-viewer id="ar-visor" class="ar__visor" alt="Vista en 3D del cuadro elegido, a tamaño real" ar ar-modes="webxr quick-look" ar-placement="wall" ar-scale="fixed" camera-controls touch-action="pan-y" shadow-intensity="0.6" exposure="1.05" interaction-prompt="none">
+<button slot="ar-button" class="btn ar__boton">Ver en mi pared con la cámara</button>
+<div id="ar-ayuda-en-vivo" class="ar__en-vivo" hidden>Mueve el teléfono despacio frente a la pared hasta que aparezca el cuadro.</div>
+</model-viewer>
+<p id="ar-estado" class="ar__estado" role="status" aria-live="polite">Preparando tu cuadro en 3D…</p>
+<ol class="ar__pasos">
+<li>Toca <strong>Ver en mi pared con la cámara</strong> y permite el uso de la cámara.</li>
+<li>Apunta a la pared y mueve el teléfono despacio, de lado a lado, hasta que la reconozca. Ayuda que la pared tenga buena luz o algún detalle (un enchufe, una moldura, un cuadro).</li>
+<li>Toca la pared donde lo quieres. Puedes arrastrarlo para moverlo. El cuadro se muestra a su tamaño real y no se puede agrandar.</li>
+</ol>
+<p class="ar__nota">Es una prueba: los colores y la moldura son aproximados. Funciona en teléfonos Android recientes con Chrome y en iPhone con Safari. No se sube ninguna foto: todo ocurre en tu teléfono.</p>
+<p><a id="ar-volver" class="btn btn--claro" href="arma-tu-cuadro.html">Volver a Arma tu cuadro</a></p>
+</main>
+<footer class="pie">
+<div class="pie__in">
+<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9AE5C">arte</span></strong><div style="font-size: 14px; color: #D9AE5C; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #B3ADBA">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #B3ADBA">© <span id="anio">2026</span> Arquidiócesis de Morelia · Am-arte. Todos los derechos reservados. <a href="terminos-de-venta.html#propiedad-intelectual" style="color: inherit">Propiedad intelectual</a></div></div></div>
+<nav aria-label="Pie de página">
+<a href="catalogo.html">Catálogo</a>
+<a href="arma-tu-cuadro.html">Arma tu cuadro</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+<a href="terminos-de-venta.html">Términos de venta</a>
+<a href="https://www.facebook.com/profile.php?id=61564878685552" rel="noopener" target="_blank">Facebook Am-arte</a>
+<a href="https://www.facebook.com/profile.php?id=61573542753715" rel="noopener" target="_blank">Facebook Pastoral</a>
+<a href="https://wa.me/524433285677" data-wa="Hola, quisiera información de Am-arte.">WhatsApp</a>
+</nav>
+</div>
+</footer>
+<script src="js/catalogo-datos.js"></script>
+<script src="js/molduras.js"></script>
+<script src="js/sitio.js"></script>
+<script type="module" src="js/model-viewer.min.js"></script>
+<script src="js/ar-cuadro.js"></script>
+</body>
+</html>

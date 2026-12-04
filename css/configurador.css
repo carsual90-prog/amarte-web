@@ -63,3 +63,4 @@
 .con-mini main{padding-bottom:128px!important}
 /* Evitar saltos mientras se arma la vista previa */
 .cfg:not(.listo){visibility:hidden;min-height:100vh}
+.cfg__ar{align-self:flex-start;margin-top:4px}.cfg__ar span{font-weight:400;opacity:.8}

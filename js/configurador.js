@@ -304,6 +304,7 @@
     var q = new URLSearchParams({ clave: o.id, medida: E.medida, material: E.material, moldura: E.moldura, ml: E.ml, mlancho: E.mlAncho, pared: E.pared });
     if (E.medida === 'personal' && valida) q.set('lado', E.lado);
     try { history.replaceState(null, '', location.pathname + '?' + q.toString() + '#' + o.id); } catch (e) {}
+    var enlaceAR = $('c-ar'); if (enlaceAR) enlaceAR.href = 'prueba-ar.html?' + q.toString();
     $('mini-total').textContent = total;
     if (flotante.open) llenarFlotante();
   }
