@@ -73,44 +73,56 @@
 </section>
 
 <form id="opciones" class="cfg__ops" aria-label="Opciones del cuadro">
+<details class="paso" id="d-imagen" open><summary><span class="paso__n">1. Imagen</span><span class="paso__valor" id="s-imagen"></span></summary>
 <fieldset>
-<legend>1. Imagen</legend>
+<legend class="sr-only">1. Imagen</legend>
 <div class="campo"><label for="c-buscar">Buscar por nombre o clave</label>
 <input id="c-buscar" type="search" autocomplete="off" spellcheck="false" placeholder="Ej. Guadalupe, IMA017…"></div>
 <div id="c-imagenes" class="miniaturas" role="radiogroup" aria-label="Imágenes"></div>
 <p id="c-nota" aria-live="polite" class="nota"></p>
 </fieldset>
+</details>
 
+<details class="paso" id="d-medida"><summary><span class="paso__n">2. Medida</span><span class="paso__valor" id="s-medida"></span></summary>
 <fieldset>
-<legend>2. Medida</legend>
+<legend class="sr-only">2. Medida</legend>
 <div id="c-medidas" class="opciones-fila"></div>
 <div id="c-personal" class="campo" hidden><label for="c-lado">Lado mayor en centímetros (de 15 a 150; el lado corto, hasta 120)</label>
 <input id="c-lado" type="number" inputmode="decimal" min="15" max="150" step="0.5" value="60" aria-describedby="c-lado-error">
 <span id="c-lado-error" class="error" aria-live="polite"></span></div>
 <p id="c-impresion" class="nota num"></p>
 </fieldset>
+</details>
 
+<details class="paso" id="d-material"><summary><span class="paso__n">3. Material</span><span class="paso__valor" id="s-material"></span></summary>
 <fieldset>
-<legend>3. Material</legend>
+<legend class="sr-only">3. Material</legend>
 <div id="c-material" class="opciones-fila"></div>
 </fieldset>
+</details>
 
+<details class="paso" id="d-moldura"><summary><span class="paso__n">4. Acabado y moldura</span><span class="paso__valor" id="s-moldura"></span></summary>
 <fieldset>
-<legend>4. Acabado y moldura</legend>
+<legend class="sr-only">4. Acabado y moldura</legend>
 <div id="c-molduras" class="opciones-col"></div>
 </fieldset>
+</details>
 
+<details class="paso" id="d-ml"><summary><span class="paso__n">5. Marialuisa (opcional)</span><span class="paso__valor" id="s-ml"></span></summary>
 <fieldset id="f-ml">
-<legend>5. Marialuisa (opcional)</legend>
+<legend class="sr-only">5. Marialuisa (opcional)</legend>
 <div id="c-ml" class="opciones-fila"></div>
 <div id="c-ml-ancho-box" style="margin-top: 12px"><p class="sub">Ancho de la marialuisa</p><div id="c-ml-ancho" class="opciones-fila"></div></div>
 </fieldset>
+</details>
 <p id="c-ml-bloq" class="aviso" hidden>La marialuisa se coloca con moldura. Elige una moldura si la quieres.</p>
 
+<details class="paso" id="d-pared"><summary><span class="paso__n">Color de la pared</span><span class="paso__valor" id="s-pared"></span></summary>
 <fieldset>
-<legend>Color de la pared para la vista previa</legend>
+<legend class="sr-only">Color de la pared para la vista previa</legend>
 <div id="c-pared" class="opciones-fila"></div>
 </fieldset>
+</details>
 
 <div class="resumen">
 <h2 style="margin: 0; font-size: 26px">Tu cuadro</h2>

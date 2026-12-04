@@ -151,13 +151,18 @@
     return fmt(m.anchoCm) + ' cm' + (m.anchoConfirmado ? '' : (m.estado === 'proveedor' ? ' (por confirmar)' : ' (estimado)'));
   }
   function pintarMolduras() {
-    var box = $('c-molduras'); box.innerHTML = '';
-    var grupo = null;
+    var raiz = $('c-molduras'); raiz.innerHTML = '';
+    var grupo = null, box = null, conteo = {};
+    MOLDURAS.forEach(function (x) { conteo[x.grupo] = (conteo[x.grupo] || 0) + 1; });
     MOLDURAS.forEach(function (m) {
       if (m.grupo !== grupo) {
-        grupo = m.grupo; var h = document.createElement('p'); h.className = 'grupo'; h.textContent = grupo; box.appendChild(h);
+        grupo = m.grupo;
+        var d = document.createElement('details'); d.className = 'grupo-mold';
+        d.open = MOLDURAS.some(function (x) { return x.grupo === grupo && x.id === E.moldura; });
+        var sm = document.createElement('summary'); sm.innerHTML = '<span>' + esc(grupo) + '</span><span class="grupo-mold__n">' + conteo[grupo] + (conteo[grupo] === 1 ? ' opción' : ' opciones') + '</span>';
+        d.appendChild(sm); box = document.createElement('div'); box.className = 'opciones-col'; d.appendChild(box); raiz.appendChild(d);
         if (m.estado === 'proveedor') { var n = document.createElement('p'); n.className = 'nota'; n.textContent = 'Modelos reales con su código. La vista muestra su color, su ancho y su acabado de forma aproximada.'; box.appendChild(n); }
-        if (m.estado === 'conceptual' && !box.querySelector('[data-nota-conceptual]')) { var n2 = document.createElement('p'); n2.className = 'nota'; n2.setAttribute('data-nota-conceptual', ''); n2.textContent = 'Diseños de muestra de Am-arte: sirven para imaginar el estilo; el modelo final se confirma contigo.'; box.appendChild(n2); }
+        if (m.estado === 'conceptual') { var n2 = document.createElement('p'); n2.className = 'nota'; n2.textContent = 'Diseños de muestra de Am-arte: sirven para imaginar el estilo; el modelo final se confirma contigo.'; box.appendChild(n2); }
       }
       var cont = document.createElement('span'); cont.style.display = 'contents';
       cont.appendChild(muestraMarco(m));
@@ -208,7 +213,7 @@
     var extW = imp.w + 2 * mlCm + 2 * marcoCm, extH = imp.h + 2 * mlCm + 2 * marcoCm;
     var valida = medidaValida();
 
-    $('f-ml').hidden = !mlOk; $('c-ml-bloq').hidden = mlOk;
+    $('d-ml').hidden = !mlOk; $('c-ml-bloq').hidden = mlOk;
     $('c-ml-ancho-box').hidden = !ml;
     $('c-personal').hidden = E.medida !== 'personal';
     mostrarErrorLado();
@@ -304,6 +309,14 @@
     var q = new URLSearchParams({ clave: o.id, medida: E.medida, material: E.material, moldura: E.moldura, ml: E.ml, mlancho: E.mlAncho, pared: E.pared });
     if (E.medida === 'personal' && valida) q.set('lado', E.lado);
     try { history.replaceState(null, '', location.pathname + '?' + q.toString() + '#' + o.id); } catch (e) {}
+    var ponValor = function (id, txt) { var el = $(id); if (el) el.textContent = txt; };
+    ponValor('s-imagen', o.titulo + ' · ' + o.clave);
+    ponValor('s-medida', E.medida === 'personal' ? (valida ? 'Personalizada, ' + fmt(imp.w) + ' × ' + fmt(imp.h) + ' cm' : 'Personalizada: revisa la medida') : porId(MEDIDAS, E.medida).nombre + ', ' + fmt(imp.w) + ' × ' + fmt(imp.h) + ' cm');
+    ponValor('s-material', porId(MATERIALES, E.material).nombre);
+    ponValor('s-moldura', m.nombre);
+    ponValor('s-ml', ml ? ml.nombre + ', ' + fmt(mlCm) + ' cm' : 'Sin marialuisa');
+    ponValor('s-pared', (porId(PAREDES, E.pared) || {}).nombre || '');
+    if (E.medida === 'personal' && !valida) { var dm = $('d-medida'); if (dm) dm.open = true; }
     var enlaceAR = $('c-ar'); if (enlaceAR) enlaceAR.href = 'prueba-ar.html?' + q.toString();
     $('mini-total').textContent = total;
     if (flotante.open) llenarFlotante();
@@ -380,6 +393,7 @@
   var tr; window.addEventListener('resize', function () { clearTimeout(tr); tr = setTimeout(function () { actualizar(); revisarMini(); }, 100); });
 
   $('c-lado').value = ladoTxt !== null && E.lado === null ? ladoTxt.slice(0, 12) : E.ladoVista;
+  if (E.medida === 'personal' && $('d-medida')) $('d-medida').open = true;
   var formOps = $('opciones'); if (formOps) formOps.addEventListener('submit', function (e) { e.preventDefault(); });
   pintarImagenes(); pintarMedidas(); pintarMateriales(); pintarMolduras(); pintarML(); pintarParedes();
   actualizar();

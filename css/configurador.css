@@ -64,3 +64,25 @@
 /* Evitar saltos mientras se arma la vista previa */
 .cfg:not(.listo){visibility:hidden;min-height:100vh}
 .cfg__ar{align-self:flex-start;margin-top:4px}.cfg__ar span{font-weight:400;opacity:.8}
+
+/* Pasos plegables: cada paso muestra lo elegido y se abre para cambiarlo */
+.paso{border:1px solid #E6DFD3;border-radius:16px;background:#FFFFFF}
+.paso>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;padding:14px 48px 14px 18px;position:relative;min-height:56px}
+.paso>summary::-webkit-details-marker{display:none}
+.paso>summary::after{content:"";position:absolute;right:22px;top:24px;width:9px;height:9px;border-right:2px solid #B8862F;border-bottom:2px solid #B8862F;transform:rotate(45deg);transition:transform .2s}
+.paso[open]>summary::after{transform:translateY(4px) rotate(-135deg)}
+.paso>summary:focus-visible{outline:3px solid #B8862F;outline-offset:2px;border-radius:16px}
+.paso__n{font-family:'Cormorant Garamond','Cormorant respaldo',Georgia,serif;font-size:24px;font-weight:600;color:#1B2A55}
+.paso__valor{font-size:15px;color:#5C5664}
+.paso>fieldset{padding:0 18px 18px;margin:0;border:0}
+.paso[open]>summary .paso__valor{color:#8A6420}
+.grupo-mold{border-top:1px solid #EFE9DE}
+.grupo-mold:first-child{border-top:0}
+.grupo-mold>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 4px;min-height:48px;font-weight:600;color:#1B2A55}
+.grupo-mold>summary::-webkit-details-marker{display:none}
+.grupo-mold>summary::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:6px;transition:transform .2s}
+.grupo-mold[open]>summary::after{transform:rotate(-135deg)}
+.grupo-mold>summary:focus-visible{outline:3px solid #B8862F;outline-offset:2px;border-radius:8px}
+.grupo-mold__n{margin-left:auto;font-weight:400;font-size:14px;color:#5C5664}
+.grupo-mold>.opciones-col{padding:0 0 14px}
+@media (prefers-reduced-motion:reduce){.paso>summary::after,.grupo-mold>summary::after{transition:none}}
