@@ -5,11 +5,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
 <title>Am-arte · Arte que inspira, arte con causa</title>
 <meta name="description" content="Arte sacro impreso en canvas y enmarcado. Cada compra sostiene a la Pastoral Penitenciaria Católica de la Arquidiócesis de Morelia.">
-<meta name="theme-color" content="#1B2A55">
+<meta name="theme-color" content="#0B2A4C">
 <!-- Cuando exista el dominio definitivo, cambia TU-DOMINIO en canonical, og:url y og:image (deben ser direcciones absolutas). -->
+<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://carsual90-prog.github.io/amarte-web/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
@@ -22,11 +22,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/sitio/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/eb-garamond-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fuentes.css">
 <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -35,10 +32,10 @@
 <header class="cab">
 <div class="cab__in">
 <a class="marca" href="index.html">
-<span class="marca__a" aria-hidden="true">A</span>
+<img class="marca__a" src="img/sitio/marca-a.webp" alt="" width="244" height="192">
 <span class="marca__t"><strong class="marca__n" translate="no">Am-<span>arte</span></strong><span class="marca__l">Arte que inspira</span></span><span class="sr-only">, ir al inicio</span>
 </a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A55" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2A4C" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <nav id="menu" class="menu" aria-label="Principal">
 <a href="index.html#causa">La causa</a>
 <a href="catalogo.html">Catálogo</a>
@@ -55,21 +52,20 @@
 
 <section id="inicio" style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 80px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 22px">
-<h1 style="margin: 0; font-size: clamp(44px, 5.6vw, 76px); line-height: 1.02; letter-spacing: -0.01em">Una imagen para tu hogar, una esperanza para quien vive en prisión.</h1>
-<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #45404D; max-width: 540px">En Am-arte creemos que el arte puede ser una puerta para encontrarnos con Dios. Creamos arte religioso de alta calidad, impreso en tela canvas y enmarcado, para llenar tus espacios de belleza, fe y esperanza. Cada obra sostiene la Pastoral Penitenciaria Católica de la Arquidiócesis de Morelia.</p>
+<span class="antetitulo">Arte sacro con propósito</span>
+<h1 style="margin: 0; font-size: clamp(40px, 5.2vw, 66px); line-height: 1.08; letter-spacing: -0.01em">Una imagen para tu hogar, una esperanza para quien vive en prisión.</h1>
+<p class="capitular lectura" style="margin: 0; font-size: 20px; line-height: 1.7; color: #332C27; max-width: 540px">En Am-arte creemos que el arte puede ser una puerta para encontrarnos con Dios. Creamos arte religioso de alta calidad, impreso en tela canvas y enmarcado, para llenar tus espacios de belleza, fe y esperanza. Cada obra sostiene la Pastoral Penitenciaria Católica de la Arquidiócesis de Morelia.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#catalogo" style="background: #1B2A55; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Ver el catálogo</a>
-<a href="#causa" style="border: 2px solid #1E1B26; color: #1E1B26; text-decoration: none; padding: 14px 26px; border-radius: 999px; font-weight: 600">Conocer la causa</a>
+<a href="#catalogo" style="background: #0B2A4C; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Ver el catálogo</a>
+<a href="#causa" style="border: 2px solid #0B2A4C; color: #0B2A4C; text-decoration: none; padding: 14px 26px; border-radius: 999px; font-weight: 600">Conocer la causa</a>
 </div>
 </div>
-<div style="justify-self: center; width: 100%; max-width: 440px; padding: 18px; background: #6B4E2E; border-radius: 220px 220px 6px 6px; box-shadow: inset 0 0 0 4px #B8862F">
-<div class="hero-img" role="img" aria-label="El Hijo de Dios, imagen IMA001 del catálogo" style="aspect-ratio: 4 / 5; border-radius: 204px 204px 2px 2px"></div>
-</div>
+<figure class="lamina" style="justify-self: center; width: 100%; max-width: 460px"><div class="hero-img" role="img" aria-label="El Hijo de Dios, imagen IMA001 del catálogo" style="aspect-ratio: 4 / 5"></div><figcaption>El Hijo de Dios · IMA001</figcaption></figure>
 </section>
 
-<section aria-label="Contempla. Descubre. Ama." style="background: #1B2A55; color: #FFFFFF; border-top: 3px solid #B8862F">
+<section aria-label="Contempla. Descubre. Ama." style="background: #0B2A4C; color: #FFFFFF; border-top: 3px solid #A8741F">
 <div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px">
-<p style="margin: 0; font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: clamp(28px, 3vw, 38px); font-style: italic; font-weight: 600; color: #F2D9A6">Contempla. Descubre. Ama.</p>
+<p style="margin: 0; font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: clamp(28px, 3vw, 38px); font-style: italic; font-weight: 600; color: #F2D9A6">Contempla. Descubre. Ama.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px 40px">
 <li style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2D9A6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="1"></rect><path d="M3 15l5-5 4 4 3-3 6 6"></path></svg><span style="font-weight: 500">Decora tus espacios</span></li>
 <li style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F2D9A6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1"></rect><path d="M12 9v12M3 13h18M12 9C10 4 6 5 7.5 8M12 9c2-5 6-4 4.5-1"></path></svg><span style="font-weight: 500">Regala con sentido</span></li>
@@ -78,130 +74,132 @@
 </div>
 </section>
 
-<section id="causa" style="background: #121A36; color: #FFFFFF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 44px">
+<section id="causa" class="sobre-oscuro" style="background: #071D35; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 88px; display: flex; flex-direction: column; gap: 44px">
+<svg class="orn orn--esperanza" viewBox="0 0 360 70" aria-hidden="true"><g fill="none" stroke="var(--orn-alambre)" stroke-width="1.8" stroke-linecap="round"><path d="M18 24Q86 54 156 40M18 29Q88 46 154 44M44.0 27.7l12 16M56.0 27.7l-12 16M47.5 32.7v6M52.5 32.7v6M84.0 34.5l12 16M96.0 34.5l-12 16M87.5 39.5v6M92.5 39.5v6M120.0 36.0l12 16M132.0 36.0l-12 16M123.5 41.0v6M128.5 41.0v6M156 40l7 -5M154 44l7 5"/><path d="M342 24Q274 54 204 40M342 29Q272 46 206 44M304.0 27.7l12 16M316.0 27.7l-12 16M307.5 32.7v6M312.5 32.7v6M264.0 34.5l12 16M276.0 34.5l-12 16M267.5 39.5v6M272.5 39.5v6M228.0 36.0l12 16M240.0 36.0l-12 16M231.5 41.0v6M236.5 41.0v6M204 40l-7 -5M206 44l-7 5"/></g><g fill="none" stroke="var(--orn-oro)" stroke-linecap="round"><path d="M180 9v56M165 23h30" stroke-width="3.5"/><path d="M180 0v4M170 6l-5-5M190 6l5-5" stroke-width="1.4"/></g></svg>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <h2 style="margin: 0; font-size: clamp(36px, 4vw, 54px); line-height: 1.05">El arte religioso hecho obra de misericordia.</h2>
 </div>
-<div style="display: flex; flex-direction: column; gap: 16px; font-size: 17px; line-height: 1.7; color: #DAD5DF">
+<div style="display: flex; flex-direction: column; gap: 16px; font-size: 17px; line-height: 1.7; color: #DCE2EA">
 <p style="margin: 0">Quien adquiere una imagen no solo lleva a su hogar una representación de la fe: contribuye directamente al acompañamiento, la dignificación y la evangelización de las personas privadas de la libertad.</p>
 <p style="margin: 0">Lo recaudado se destina a necesidades concretas que las instituciones no alcanzan a cubrir.</p>
 </div>
 </div>
 <ul class="causa-lista" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px">
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Materiales de catequesis y formación humana</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Materiales de catequesis y formación humana</span></li>
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Celebraciones litúrgicas y sacramentales</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Celebraciones litúrgicas y sacramentales</span></li>
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Dignificación de capillas y espacios de oración</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Dignificación de capillas y espacios de oración</span></li>
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Artículos de higiene, ropa y bienes básicos</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Artículos de higiene, ropa y bienes básicos</span></li>
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Comidas y convivencias en Navidad y Año Nuevo</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Comidas y convivencias en Navidad y Año Nuevo</span></li>
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Aguinaldos y detalles navideños para los internos</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Aguinaldos y detalles navideños para los internos</span></li>
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Retiros, Viacrucis, pastorelas y actividades culturales</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Retiros, Viacrucis, pastorelas y actividades culturales</span></li>
 
-<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #3A3545; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9AE5C" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Equipo audiovisual, instrumentos y material didáctico</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; padding: 18px 20px; border: 1px solid #2A3A52; border-radius: 14px; line-height: 1.5"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B46A" stroke-width="2" stroke-linecap="round" style="flex-shrink: 0; margin-top: 2px"><path d="M12 4v16M6 10h12"></path></svg><span>Equipo audiovisual, instrumentos y material didáctico</span></li>
 
 </ul>
 </div>
 </section>
 
+<div class="orla"><svg class="orn orn--lirio" viewBox="0 0 320 50" aria-hidden="true"><path d="M15 32Q65 12 135 29M185 29Q255 12 305 32M160 42Q150 20 139 12Q138 32 160 42M160 42Q170 20 181 12Q182 32 160 42M160 32Q146 15 160 2Q174 15 160 32" fill="none" stroke="var(--orn-oro)" stroke-width="1.4" stroke-linecap="round"/></svg></div>
 <section id="catalogo" style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
 <h2 style="margin: 0; font-size: clamp(36px, 4vw, 54px); line-height: 1.05">Arte sacro para tu hogar, tu parroquia o tu capilla</h2>
 </div>
-<p style="margin: 0; max-width: 380px; color: #45404D; line-height: 1.6">Más de 290 imágenes en el catálogo, y seguimos sumando. Cada obra tiene su clave: pídela por WhatsApp citando la clave, la medida y el acabado.</p>
+<p style="margin: 0; max-width: 380px; color: #4A433D; line-height: 1.6">Más de 290 imágenes en el catálogo, y seguimos sumando. Cada obra tiene su clave: pídela por WhatsApp citando la clave, la medida y el acabado.</p>
 </div>
 <div role="list" aria-label="Colecciones" style="display: flex; flex-wrap: wrap; gap: 10px">
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Jesucristo</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Jesucristo</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Virgen María</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Virgen María</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Sagrada Familia</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Sagrada Familia</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Santos</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Santos</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Ángeles y arcángeles</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Ángeles y arcángeles</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Santo Niño de la Salud</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Santo Niño de la Salud</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Escenas bíblicas</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Escenas bíblicas</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Vía Crucis</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Vía Crucis</a>
 
-<a role="listitem" href="catalogo.html" style="border: 1px solid #CFC5B5; background: #FFFFFF; color: #1E1B26; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Arte universal</a>
+<a role="listitem" href="catalogo.html" style="border: 1px solid #D9CBB2; background: #FFFFFF; color: #332C27; text-decoration: none; padding: 12px 16px; border-radius: 999px; font-size: 14px; font-weight: 500">Arte universal</a>
 
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(max(150px, calc(25% - 16px)), 1fr)); gap: 24px 16px">
 
 <article style="display: flex; flex-direction: column; gap: 14px">
-<div style="padding: 14px; background: #6B4E2E; box-shadow: inset 0 0 0 3px #B8862F; border-radius: 4px">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E1B26"><img src="img/catalogo/mini/IMA001.webp" alt="El Hijo de Dios" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<div style="padding: 14px; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 18px 30px -22px rgba(51,44,39,.55); border-radius: 0">
+<div style="position: relative; aspect-ratio: 4 / 5; background: #332C27"><img src="img/catalogo/mini/IMA001.webp" alt="El Hijo de Dios" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8A6420">IMA001</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">El Hijo de Dios</h3></div></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8C6118">IMA001</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">El Hijo de Dios</h3></div></div>
 </article>
 
 <article style="display: flex; flex-direction: column; gap: 14px">
-<div style="padding: 14px; background: #6B4E2E; box-shadow: inset 0 0 0 3px #B8862F; border-radius: 4px">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E1B26"><img src="img/catalogo/mini/IMA021.webp" alt="Virgen de Guadalupe" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<div style="padding: 14px; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 18px 30px -22px rgba(51,44,39,.55); border-radius: 0">
+<div style="position: relative; aspect-ratio: 4 / 5; background: #332C27"><img src="img/catalogo/mini/IMA021.webp" alt="Virgen de Guadalupe" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8A6420">IMA021</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Virgen de Guadalupe</h3></div></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8C6118">IMA021</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Virgen de Guadalupe</h3></div></div>
 </article>
 
 <article style="display: flex; flex-direction: column; gap: 14px">
-<div style="padding: 14px; background: #6B4E2E; box-shadow: inset 0 0 0 3px #B8862F; border-radius: 4px">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E1B26"><img src="img/catalogo/mini/IMA017.webp" alt="Niño de la Salud" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<div style="padding: 14px; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 18px 30px -22px rgba(51,44,39,.55); border-radius: 0">
+<div style="position: relative; aspect-ratio: 4 / 5; background: #332C27"><img src="img/catalogo/mini/IMA017.webp" alt="Niño de la Salud" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8A6420">IMA017</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Niño de la Salud</h3></div></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8C6118">IMA017</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Niño de la Salud</h3></div></div>
 </article>
 
 <article style="display: flex; flex-direction: column; gap: 14px">
-<div style="padding: 14px; background: #6B4E2E; box-shadow: inset 0 0 0 3px #B8862F; border-radius: 4px">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E1B26"><img src="img/catalogo/mini/IMA003.webp" alt="Buen Pastor I" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<div style="padding: 14px; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 18px 30px -22px rgba(51,44,39,.55); border-radius: 0">
+<div style="position: relative; aspect-ratio: 4 / 5; background: #332C27"><img src="img/catalogo/mini/IMA003.webp" alt="Buen Pastor I" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8A6420">IMA003</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Buen Pastor I</h3></div></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8C6118">IMA003</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Buen Pastor I</h3></div></div>
 </article>
 
 <article style="display: flex; flex-direction: column; gap: 14px">
-<div style="padding: 14px; background: #6B4E2E; box-shadow: inset 0 0 0 3px #B8862F; border-radius: 4px">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E1B26"><img src="img/catalogo/mini/IMA018.webp" alt="Virgen María" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<div style="padding: 14px; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 18px 30px -22px rgba(51,44,39,.55); border-radius: 0">
+<div style="position: relative; aspect-ratio: 4 / 5; background: #332C27"><img src="img/catalogo/mini/IMA018.webp" alt="Virgen María" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8A6420">IMA018</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Virgen María</h3></div></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8C6118">IMA018</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">Virgen María</h3></div></div>
 </article>
 
 <article style="display: flex; flex-direction: column; gap: 14px">
-<div style="padding: 14px; background: #6B4E2E; box-shadow: inset 0 0 0 3px #B8862F; border-radius: 4px">
-<div style="position: relative; aspect-ratio: 4 / 5; background: #1E1B26"><img src="img/catalogo/mini/IMA033.webp" alt="San José y Jesús I" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
+<div style="padding: 14px; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 18px 30px -22px rgba(51,44,39,.55); border-radius: 0">
+<div style="position: relative; aspect-ratio: 4 / 5; background: #332C27"><img src="img/catalogo/mini/IMA033.webp" alt="San José y Jesús I" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block"></div>
 </div>
-<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8A6420">IMA033</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">San José y Jesús I</h3></div></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline"><div><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; color: #8C6118">IMA033</span><h3 style="margin: 2px 0 0; font-size: clamp(19px, 2vw, 26px); line-height: 1.1">San José y Jesús I</h3></div></div>
 </article>
 
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><a href="catalogo.html" style="background: #1B2A55; color: #FFFFFF; text-decoration: none; padding: 16px 30px; border-radius: 999px; font-weight: 600">Ver el catálogo completo</a><a href="arma-tu-cuadro.html" style="border: 2px solid #1B2A55; color: #1B2A55; text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 600">Arma tu cuadro con vista previa</a></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><a href="catalogo.html" style="background: #0B2A4C; color: #FFFFFF; text-decoration: none; padding: 16px 30px; border-radius: 999px; font-weight: 600">Ver el catálogo completo</a><a href="arma-tu-cuadro.html" style="border: 2px solid #0B2A4C; color: #0B2A4C; text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 600">Arma tu cuadro con vista previa</a></div>
 <details class="mas mas--centro"><summary><span class="mas__abrir">Medidas, acabados y material</span><span class="mas__cerrar">Ocultar medidas, acabados y material</span></summary><div class="mas__cuerpo">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px">
-<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 18px; padding: 24px"><h3 style="margin: 0 0 6px; font-size: 26px">Medidas</h3><p style="margin: 0; color: #45404D; line-height: 1.8">Carta: 21.59 × 27.94 cm<br>Mediana: 40 × 50 cm<br>Jumbo: 60 × 75 cm<br>Tamaño personalizado, hasta 120 cm de ancho</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 18px; padding: 24px"><h3 style="margin: 0 0 6px; font-size: 26px">Acabados</h3><p style="margin: 0; color: #45404D; line-height: 1.8">Bastidor<br>Bastidor con caja veneciana<br>Moldura de poliestireno, con o sin marialuisa<br>Marco de madera con repujado en pan de oro</p></div>
-<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 18px; padding: 24px"><h3 style="margin: 0 0 6px; font-size: 26px">Material</h3><p style="margin: 0; color: #45404D; line-height: 1.7">Tela canvas de poliéster y algodón, con textura similar a la del óleo sobre lienzo y fino acabado mate que no refleja la luz, o vinil mate, más económico. ¿No ves la imagen que buscas? Con gusto la incluimos para ti.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E3D8C4; border-radius: 18px; padding: 24px"><h3 style="margin: 0 0 6px; font-size: 26px">Medidas</h3><p style="margin: 0; color: #4A433D; line-height: 1.8">Carta: 21.59 × 27.94 cm<br>Mediana: 40 × 50 cm<br>Jumbo: 60 × 75 cm<br>Tamaño personalizado, hasta 120 cm de ancho</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E3D8C4; border-radius: 18px; padding: 24px"><h3 style="margin: 0 0 6px; font-size: 26px">Acabados</h3><p style="margin: 0; color: #4A433D; line-height: 1.8">Bastidor<br>Bastidor con caja veneciana<br>Moldura de poliestireno, con o sin marialuisa<br>Marco de madera con repujado en pan de oro</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E3D8C4; border-radius: 18px; padding: 24px"><h3 style="margin: 0 0 6px; font-size: 26px">Material</h3><p style="margin: 0; color: #4A433D; line-height: 1.7">Tela canvas de poliéster y algodón, con textura similar a la del óleo sobre lienzo y fino acabado mate que no refleja la luz, o vinil mate, más económico. ¿No ves la imagen que buscas? Con gusto la incluimos para ti.</p></div>
 </div>
 </div></details>
 </section>
 
-<section id="proceso" style="background: #F3EDE3">
+<section id="proceso" style="background: #F2EADB">
 <div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
 <h2 style="margin: 0; font-size: clamp(34px, 3.8vw, 50px)">Cómo se hace cada pieza</h2>
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 28px">
-<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 48px; font-weight: 700; color: #1B2A55; line-height: 1">I</span><h3 style="margin: 0; font-size: 26px">Diseño digital</h3><p style="margin: 0; color: #45404D; line-height: 1.6">Imágenes trabajadas y retocadas para lograr definición, luz y textura de óleo.</p></li>
-<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 48px; font-weight: 700; color: #1B2A55; line-height: 1">II</span><h3 style="margin: 0; font-size: 26px">Impresión en canvas</h3><p style="margin: 0; color: #45404D; line-height: 1.6">Impresión de gran formato sobre tela canvas, con control de color y calidad.</p></li>
-<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 48px; font-weight: 700; color: #1B2A55; line-height: 1">III</span><h3 style="margin: 0; font-size: 26px">Enmarcado artesanal</h3><p style="margin: 0; color: #45404D; line-height: 1.6">Montaje en bastidor y molduras cortadas y unidas a mano en nuestro taller.</p></li>
-<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 48px; font-weight: 700; color: #1B2A55; line-height: 1">IV</span><h3 style="margin: 0; font-size: 26px">Entrega con causa</h3><p style="margin: 0; color: #45404D; line-height: 1.6">Revisión final, embalaje y entrega. Tu compra llega también a la cárcel.</p></li>
+<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 48px; font-weight: 700; color: #0B2A4C; line-height: 1">I</span><h3 style="margin: 0; font-size: 26px">Diseño digital</h3><p style="margin: 0; color: #4A433D; line-height: 1.6">Imágenes trabajadas y retocadas para lograr definición, luz y textura de óleo.</p></li>
+<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 48px; font-weight: 700; color: #0B2A4C; line-height: 1">II</span><h3 style="margin: 0; font-size: 26px">Impresión en canvas</h3><p style="margin: 0; color: #4A433D; line-height: 1.6">Impresión de gran formato sobre tela canvas, con control de color y calidad.</p></li>
+<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 48px; font-weight: 700; color: #0B2A4C; line-height: 1">III</span><h3 style="margin: 0; font-size: 26px">Enmarcado artesanal</h3><p style="margin: 0; color: #4A433D; line-height: 1.6">Montaje en bastidor y molduras cortadas y unidas a mano en nuestro taller.</p></li>
+<li style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 48px; font-weight: 700; color: #0B2A4C; line-height: 1">IV</span><h3 style="margin: 0; font-size: 26px">Entrega con causa</h3><p style="margin: 0; color: #4A433D; line-height: 1.6">Revisión final, embalaje y entrega. Tu compra llega también a la cárcel.</p></li>
 </ol>
 </div>
 </section>
@@ -210,14 +208,14 @@
 <img src="img/sitio/mt-25-36.webp" width="1280" height="720" loading="lazy" alt="Jesús consuela a un hombre en prisión. «Estuve en la cárcel y me fueron a ver» (Mt 25,36)" style="height: auto; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px; display: block">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 56px">
 <div style="display: flex; flex-direction: column; gap: 18px">
-<h2 style="margin: 0; font-size: clamp(36px, 4vw, 54px); line-height: 1.05">Pastoral Penitenciaria Católica</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #45404D">Es la acción de la Iglesia Católica en los centros penitenciarios. Formamos parte de la Pastoral Social de la Arquidiócesis de Morelia y, con sede en el Santuario del Santo Niño de la Salud, llevamos la presencia de Dios y su Buena Noticia a quienes viven la realidad carcelaria, acompañándolos con esperanza y fe.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #45404D">Servimos especialmente en el Centro Penitenciario “David Franco Rodríguez” y en el Centro de Delitos de Alto Impacto No. 1, rumbo a Mil Cumbres, buscando que nuestros hermanos y hermanas privados de la libertad vivan un encuentro con Cristo, consigo mismos y con la Iglesia, en un camino de libertad interior y reconciliación.</p>
-<p style="margin: 0; font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 30px; font-style: italic; font-weight: 600; color: #1B2A55">“Conoce, súmate, comparte la fe y aporta esperanza.”</p>
+<h2 style="color: #633341; margin: 0; font-size: clamp(36px, 4vw, 54px); line-height: 1.05">Pastoral Penitenciaria Católica</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A433D">Es la acción de la Iglesia Católica en los centros penitenciarios. Formamos parte de la Pastoral Social de la Arquidiócesis de Morelia y, con sede en el Santuario del Santo Niño de la Salud, llevamos la presencia de Dios y su Buena Noticia a quienes viven la realidad carcelaria, acompañándolos con esperanza y fe.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A433D">Servimos especialmente en el Centro Penitenciario “David Franco Rodríguez” y en el Centro de Delitos de Alto Impacto No. 1, rumbo a Mil Cumbres, buscando que nuestros hermanos y hermanas privados de la libertad vivan un encuentro con Cristo, consigo mismos y con la Iglesia, en un camino de libertad interior y reconciliación.</p>
+<p style="margin: 0; font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 30px; font-style: italic; font-weight: 600; color: #0B2A4C">“Conoce, súmate, comparte la fe y aporta esperanza.”</p>
 <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-top: 8px">
-<div><div style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 52px; font-weight: 700; color: #1B2A55; line-height: 1">2</div><div style="color: #5C5664; font-size: 14px; margin-top: 4px">centros penitenciarios</div></div>
-<div><div style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 52px; font-weight: 700; color: #1B2A55; line-height: 1">30+</div><div style="color: #5C5664; font-size: 14px; margin-top: 4px">agentes de pastoral</div></div>
-<div><div style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 52px; font-weight: 700; color: #1B2A55; line-height: 1">290+</div><div style="color: #5C5664; font-size: 14px; margin-top: 4px">imágenes en catálogo</div></div>
+<div><div style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 52px; font-weight: 700; color: #0B2A4C; line-height: 1">2</div><div style="color: #615850; font-size: 14px; margin-top: 4px">centros penitenciarios</div></div>
+<div><div style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 52px; font-weight: 700; color: #0B2A4C; line-height: 1">30+</div><div style="color: #615850; font-size: 14px; margin-top: 4px">agentes de pastoral</div></div>
+<div><div style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 52px; font-weight: 700; color: #0B2A4C; line-height: 1">290+</div><div style="color: #615850; font-size: 14px; margin-top: 4px">imágenes en catálogo</div></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center"><a class="btn" href="nuestra-pastoral.html">Conoce nuestra pastoral</a><a href="https://www.facebook.com/profile.php?id=61573542753715" style="font-weight: 600; display: inline-block; padding: 12px 0">Síguenos en Facebook</a></div>
 </div>
@@ -227,36 +225,37 @@
 </div>
 </section>
 
-<section aria-label="Testimonios" style="background: #F3EDE3">
+<section aria-label="Testimonios" style="background: #F2EADB">
 <div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 32px">
 <h2 style="margin: 0; font-size: clamp(34px, 3.8vw, 50px)">Testimonios</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px">
-<figure style="margin: 0; background: #FFFFFF; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><blockquote style="margin: 0; font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 23px; line-height: 1.45">Acabábamos de terminar la oración ante el Santísimo que cerraba el Kerigma. Casi al retirarnos se acerca uno y me dice: <em>“Hermanito… yo creo que si en este momento estuviera aquí mi papá… tal vez lo podría perdonar.”</em></blockquote><figcaption style="color: #5C5664; font-size: 14px">Equipo de Pastoral Penitenciaria</figcaption></figure>
-<figure style="margin: 0; background: #FFFFFF; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><blockquote style="margin: 0; font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 23px; line-height: 1.45">Al despedirse, uno de ellos me dice: <em>“Hermana, rece por mí, tal día cumplo años.”</em> Le pregunté qué regalo quería. Lo que menos imaginé, lo que pediría un niño: <em>“Un chocolate, por favor; hace mucho que no como uno.”</em></blockquote><figcaption style="color: #5C5664; font-size: 14px">Equipo de Pastoral Penitenciaria</figcaption></figure>
+<figure style="margin: 0; background: #FFFFFF; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><blockquote style="margin: 0; font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 23px; line-height: 1.45">Acabábamos de terminar la oración ante el Santísimo que cerraba el Kerigma. Casi al retirarnos se acerca uno y me dice: <em>“Hermanito… yo creo que si en este momento estuviera aquí mi papá… tal vez lo podría perdonar.”</em></blockquote><figcaption style="color: #615850; font-size: 14px">Equipo de Pastoral Penitenciaria</figcaption></figure>
+<figure style="margin: 0; background: #FFFFFF; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px"><blockquote style="margin: 0; font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 23px; line-height: 1.45">Al despedirse, uno de ellos me dice: <em>“Hermana, rece por mí, tal día cumplo años.”</em> Le pregunté qué regalo quería. Lo que menos imaginé, lo que pediría un niño: <em>“Un chocolate, por favor; hace mucho que no como uno.”</em></blockquote><figcaption style="color: #615850; font-size: 14px">Equipo de Pastoral Penitenciaria</figcaption></figure>
 </div>
-<p style="margin: 0; text-align: center; font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 26px; font-style: italic; color: #1B2A55">“Acuérdense de los presos, como si estuvieran presos con ellos.” <span style="font-family: Inter, sans-serif; font-style: normal; font-size: 14px; color: #5C5664">Heb 13,3</span></p>
+<svg class="orn orn--crismon" viewBox="0 0 320 54" aria-hidden="true"><path d="M20 28H128M192 28H300M139 7L181 49M181 7L139 49M160 2V52M160 5C187 5 187 23 160 23" fill="none" stroke="var(--orn-oro)" stroke-width="1.5" stroke-linecap="round"/></svg>
+<p style="margin: 0; text-align: center; font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 26px; font-style: italic; color: #0B2A4C">“Acuérdense de los presos, como si estuvieran presos con ellos.” <span style="font-family: 'Source Sans 3', sans-serif; font-style: normal; font-size: 14px; color: #615850">Heb 13,3</span></p>
 </div>
 </section>
 
 <section id="participa" style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 36px">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
-<h2 style="margin: 0; font-size: clamp(36px, 4vw, 54px); line-height: 1.05">¿Cómo colaborar?</h2>
-<p style="margin: 0; font-size: 18px; color: #45404D">Hay muchas formas de abrir una puerta de esperanza. Elige la tuya.</p>
+<h2 style="color: #633341; margin: 0; font-size: clamp(36px, 4vw, 54px); line-height: 1.05">¿Cómo colaborar?</h2>
+<p style="margin: 0; font-size: 18px; color: #4A433D">Hay muchas formas de abrir una puerta de esperanza. Elige la tuya.</p>
 </div>
 <div class="colabora-tarjetas" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px">
-<div style="background: #1B2A55; color: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 26px">Adquiere una imagen</h3><p style="margin: 0; color: #DCE3F5; line-height: 1.6; flex-grow: 1">Arte sacro Am-arte para tu hogar, tu parroquia o para regalar.</p><a href="catalogo.html" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #1B2A55; background: #F2D9A6">Ver catálogo</a></div>
-<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 26px">Adopta espiritualmente a un preso</h3><p style="margin: 0; color: #45404D; line-height: 1.6; flex-grow: 1">“Pidan y se les dará.” Comprométete a orar por quienes más lo necesitan.</p><a href="https://wa.me/524433285677?text=Hola%2C%20quiero%20adoptar%20espiritualmente%20a%20un%20preso" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #1E1B26">Quiero orar</a></div>
-<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 26px">Súmate al equipo</h3><p style="margin: 0; color: #45404D; line-height: 1.6; flex-grow: 1">Se necesitan más apóstoles de la misericordia de Dios.</p><a href="nuestra-pastoral.html#agente" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #1E1B26">Quiero sumarme</a></div>
-<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 26px">Apoya económicamente</h3><p style="margin: 0; color: #45404D; line-height: 1.6; flex-grow: 1">Tu aportación sostiene la evangelización y la atención a necesidades básicas.</p><a href="#contacto" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #1E1B26">Contáctanos</a></div>
-<div style="background: #FFFFFF; border: 1px solid #E6DFD3; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 26px">Dona artículos</h3><p style="margin: 0; color: #45404D; line-height: 1.6; flex-grow: 1">Aseo personal, limpieza y ropa blanca para nuestros hermanos presos.</p><a href="nuestra-pastoral.html#donativos" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #1E1B26">Ver la lista</a></div>
+<div class="sobre-oscuro" style="background: #0B2A4C; color: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg class="ilu" viewBox="0 0 64 64" aria-hidden="true" style="width:56px;height:56px"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18h36v40H14z"/><path d="M19 23h26v30H19z"/><path d="M14 18L32 7l18 11"/><circle cx="32" cy="7" r="1.6"/><path d="M25 53c0-6 3-9 7-9s7 3 7 9"/><circle cx="32" cy="38" r="3.4"/><circle cx="32" cy="37" r="6.5" stroke="var(--orn-oro)"/></g></svg><h3 style="margin: 0; font-size: 26px">Adquiere una imagen</h3><p style="margin: 0; color: #E9EDF5; line-height: 1.6; flex-grow: 1">Arte sacro Am-arte para tu hogar, tu parroquia o para regalar.</p><a href="catalogo.html" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #0B2A4C; background: #F2D9A6">Ver catálogo</a></div>
+<div style="background: #FFFFFF; border: 1px solid #E3D8C4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg class="ilu" viewBox="0 0 64 64" aria-hidden="true" style="width:56px;height:56px"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M32 16c-4 6-6 13-6 21v8l-9 9"/><path d="M32 16c4 6 6 13 6 21v8l9 9"/><path d="M32 16v31"/><path d="M26 33l-5 3v9M38 33l5 3v9"/><path d="M12 50l8 8M52 50l-8 8"/><g stroke="var(--orn-oro)"><path d="M32 3v6M22 7l3 4M42 7l-3 4M16 14l4 2M48 14l-4 2"/></g></g></svg><h3 style="margin: 0; font-size: 26px">Adopta espiritualmente a un preso</h3><p style="margin: 0; color: #4A433D; line-height: 1.6; flex-grow: 1">“Pidan y se les dará.” Comprométete a orar por quienes más lo necesitan.</p><a href="https://wa.me/524433285677?text=Hola%2C%20quiero%20adoptar%20espiritualmente%20a%20un%20preso" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #0B2A4C">Quiero orar</a></div>
+<div style="background: #FFFFFF; border: 1px solid #E3D8C4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg class="ilu" viewBox="0 0 64 64" aria-hidden="true" style="width:56px;height:56px"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M32 31c-6-6-14-2-12 5 2 5 12 11 12 11s10-6 12-11c2-7-6-11-12-5z" stroke="var(--orn-oro)"/><path d="M5 38c5 0 9 3 13 8l8 9h12l8-9c4-5 8-8 13-8"/><path d="M12 52l8 8M52 52l-8 8"/></g></svg><h3 style="margin: 0; font-size: 26px">Súmate al equipo</h3><p style="margin: 0; color: #4A433D; line-height: 1.6; flex-grow: 1">Se necesitan más apóstoles de la misericordia de Dios.</p><a href="nuestra-pastoral.html#agente" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #0B2A4C">Quiero sumarme</a></div>
+<div style="background: #FFFFFF; border: 1px solid #E3D8C4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg class="ilu" viewBox="0 0 64 64" aria-hidden="true" style="width:56px;height:56px"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 44h8l9-5h11a4 4 0 0 1 0 8h-8"/><path d="M33 46l12-7a4 4 0 0 1 5 6l-13 10H21l-8 3H5"/><circle cx="36" cy="18" r="8" stroke="var(--orn-oro)"/><path d="M36 13v10M33 16h6" stroke="var(--orn-oro)"/><path d="M36 29v3M31 30l1 2M41 30l-1 2" stroke="var(--orn-oro)"/></g></svg><h3 style="margin: 0; font-size: 26px">Apoya económicamente</h3><p style="margin: 0; color: #4A433D; line-height: 1.6; flex-grow: 1">Tu aportación sostiene la evangelización y la atención a necesidades básicas.</p><a href="#contacto" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #0B2A4C">Contáctanos</a></div>
+<div style="background: #FFFFFF; border: 1px solid #E3D8C4; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><svg class="ilu" viewBox="0 0 64 64" aria-hidden="true" style="width:56px;height:56px"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 32h42v24H11z"/><path d="M11 32l-5-7h52l-5 7"/><path d="M32 32v24"/><path d="M24 22V12l-5 2-3-6 8-4h3a5 5 0 0 0 10 0h3l8 4-3 6-5-2v10" stroke="var(--orn-oro)"/></g></svg><h3 style="margin: 0; font-size: 26px">Dona artículos</h3><p style="margin: 0; color: #4A433D; line-height: 1.6; flex-grow: 1">Aseo personal, limpieza y ropa blanca para nuestros hermanos presos.</p><a href="nuestra-pastoral.html#donativos" style="align-self: flex-start; text-decoration: none; padding: 12px 20px; border-radius: 999px; font-weight: 600; color: #FFFFFF; background: #0B2A4C">Ver la lista</a></div>
 </div>
 </section>
 
-<section id="contacto" style="background: #F3EDE3">
+<section id="contacto" style="background: #F2EADB">
 <div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-size: clamp(36px, 4vw, 54px)">Pedidos y contacto</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #45404D">Escríbenos con la clave de la imagen, la medida y el acabado que te interesan.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A433D">Escríbenos con la clave de la imagen, la medida y el acabado que te interesan.</p>
 <div style="display: flex; flex-direction: column; gap: 10px; line-height: 1.6">
 <div><strong>Santuario:</strong> <a href="tel:4433140833">443 314 0833</a></div>
 <div><strong>WhatsApp:</strong> <a href="https://wa.me/524433285677">443 328 5677</a></div>
@@ -285,8 +284,8 @@
 <label class="campo" for="f-mensaje">Mensaje (opcional)
 <textarea id="f-mensaje" name="mensaje" rows="3" style="resize: vertical"></textarea></label>
 <button class="btn" type="submit">Enviar pedido por WhatsApp</button>
-<p id="form-estado" role="status" style="margin: 0; font-size: 14px; color: #1B2A55; min-height: 1em"></p>
-<p style="margin: 0; font-size: 13px; color: #5C5664">Se abrirá WhatsApp con tu pedido ya escrito; solo tienes que enviarlo. ¿Quieres ver cómo queda enmarcado? Usa <a href="arma-tu-cuadro.html">Arma tu cuadro</a>. Al enviar tu pedido aceptas nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a> y los <a href="terminos-de-venta.html">términos de venta</a>.</p>
+<p id="form-estado" role="status" style="margin: 0; font-size: 14px; color: #0B2A4C; min-height: 1em"></p>
+<p style="margin: 0; font-size: 13px; color: #615850">Se abrirá WhatsApp con tu pedido ya escrito; solo tienes que enviarlo. ¿Quieres ver cómo queda enmarcado? Usa <a href="arma-tu-cuadro.html">Arma tu cuadro</a>. Al enviar tu pedido aceptas nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a> y los <a href="terminos-de-venta.html">términos de venta</a>.</p>
 </form>
 </div>
 </section>
@@ -294,7 +293,7 @@
 </main>
 <footer class="pie">
 <div class="pie__in">
-<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9AE5C">arte</span></strong><div style="font-size: 14px; color: #D9AE5C; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #B3ADBA">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #B3ADBA">© <span id="anio">2026</span> Arquidiócesis de Morelia · Am-arte. Todos los derechos reservados. <a href="terminos-de-venta.html#propiedad-intelectual" style="color: inherit">Propiedad intelectual</a></div></div></div>
+<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-am-arte.webp" width="480" height="480" loading="lazy" alt="Logotipo de Am-arte, arte que inspira" style="height: 112px; width: 112px; border-radius: 50%; background: #FAF6EE; padding: 3px"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9B46A">arte</span></strong><div style="font-size: 14px; color: #D9B46A; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #BDB5A8">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #BDB5A8">© <span id="anio">2026</span> Arquidiócesis de Morelia · Am-arte. Todos los derechos reservados. <a href="terminos-de-venta.html#propiedad-intelectual" style="color: inherit">Propiedad intelectual</a></div></div></div>
 <nav aria-label="Pie de página">
 <a href="catalogo.html">Catálogo</a>
 <a href="arma-tu-cuadro.html">Arma tu cuadro</a>

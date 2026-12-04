@@ -5,11 +5,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
 <title>Arma tu cuadro · Am-arte</title>
 <meta name="description" content="Elige una imagen de arte sacro, su medida, la moldura y la marialuisa, y mira cómo queda tu cuadro antes de pedirlo.">
-<meta name="theme-color" content="#1B2A55">
+<meta name="theme-color" content="#0B2A4C">
 <!-- Cuando exista el dominio definitivo, cambia TU-DOMINIO en canonical, og:url y og:image (deben ser direcciones absolutas). -->
+<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://carsual90-prog.github.io/amarte-web/arma-tu-cuadro.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
@@ -22,11 +22,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/sitio/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/cormorant-garamond-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/eb-garamond-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fuentes.css">
 <link rel="stylesheet" href="css/estilos.css">
 <link rel="stylesheet" href="css/configurador.css">
@@ -36,10 +33,10 @@
 <header class="cab">
 <div class="cab__in">
 <a class="marca" href="index.html">
-<span class="marca__a" aria-hidden="true">A</span>
+<img class="marca__a" src="img/sitio/marca-a.webp" alt="" width="244" height="192">
 <span class="marca__t"><strong class="marca__n" translate="no">Am-<span>arte</span></strong><span class="marca__l">Arte que inspira</span></span><span class="sr-only">, ir al inicio</span>
 </a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A55" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2A4C" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <nav id="menu" class="menu" aria-label="Principal">
 <a href="index.html#causa">La causa</a>
 <a href="catalogo.html">Catálogo</a>
@@ -54,7 +51,7 @@
 <main id="contenido" style="max-width: 1280px; margin: 0 auto; padding: 36px 20px 72px; display: flex; flex-direction: column; gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 8px; max-width: 720px">
 <h1 style="margin: 0; font-size: clamp(40px, 6vw, 64px); line-height: 1">Arma tu cuadro</h1>
-<p style="margin: 0; color: #45404D; font-size: 17px; line-height: 1.6">Elige la imagen, la medida, la moldura y la marialuisa. La vista previa cambia con cada elección, y al final nos mandas tu cuadro por WhatsApp.</p>
+<p style="margin: 0; color: #4A433D; font-size: 17px; line-height: 1.6">Elige la imagen, la medida, la moldura y la marialuisa. La vista previa cambia con cada elección, y al final nos mandas tu cuadro por WhatsApp.</p>
 </div>
 <div id="fallo-configurador" class="fallo-carga" role="alert" hidden><p>No pudimos cargar el configurador. Recarga la página; si el problema sigue, escríbenos y armamos tu cuadro contigo por WhatsApp.</p><a class="btn" href="https://wa.me/524433285677?text=Hola%2C%20no%20pude%20usar%20Arma%20tu%20cuadro%20en%20la%20p%C3%A1gina.%20%C2%BFMe%20ayudan%20a%20armar%20mi%20cuadro%3F" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
 <noscript><div class="fallo-carga"><p>Esta sección necesita JavaScript activado en tu navegador. También puedes pedir tu imagen por WhatsApp.</p><a class="btn" href="https://wa.me/524433285677?text=Hola%2C%20no%20pude%20usar%20Arma%20tu%20cuadro%20en%20la%20p%C3%A1gina.%20%C2%BFMe%20ayudan%20a%20armar%20mi%20cuadro%3F">Escribir por WhatsApp</a></div></noscript>
@@ -64,11 +61,11 @@
 <div id="capa-marco" class="capa-marco"><span id="piezas" class="piezas" aria-hidden="true" hidden><i></i><i></i><i></i><i></i></span><div id="capa-ml" class="capa-ml"><img id="capa-img" alt="" decoding="async"></div><span id="sombra" class="sombra" aria-hidden="true" hidden></span></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; align-items: baseline">
-<p style="margin: 0; font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 26px; font-weight: 600"><span id="v-titulo"></span> <span id="v-clave" style="font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #8A6420"></span></p>
-<p aria-live="polite" class="num" style="margin: 0; color: #45404D; font-size: 15px">Medida total aproximada: <strong id="v-total"></strong></p>
+<p style="margin: 0; font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 26px; font-weight: 600"><span id="v-titulo"></span> <span id="v-clave" style="font-family: 'Source Sans 3', sans-serif; font-size: 14px; font-weight: 600; color: #8C6118"></span></p>
+<p aria-live="polite" class="num" style="margin: 0; color: #4A433D; font-size: 15px">Medida total aproximada: <strong id="v-total"></strong></p>
 </div>
 <div aria-hidden="true" id="escala" style="display: flex; align-items: flex-end; gap: 18px"></div>
-<p style="margin: 0; font-size: 13px; color: #5C5664">Vista previa ilustrativa. La imagen se muestra completa, sin recortes; la medida de impresión se ajusta a su proporción. El acabado final de cada moldura puede variar ligeramente.</p>
+<p style="margin: 0; font-size: 13px; color: #615850">Vista previa ilustrativa. La imagen se muestra completa, sin recortes; la medida de impresión se ajusta a su proporción. El acabado final de cada moldura puede variar ligeramente.</p>
 <div class="cfg__pared-ops"><a id="c-ar" class="btn btn--claro cfg__ar" href="prueba-ar.html">Ver en mi pared con la cámara <span>(prueba)</span></a>
 <a id="c-foto" class="btn btn--claro cfg__ar" href="pared-foto.html">Probar con una foto de mi pared</a></div>
 </section>
@@ -128,10 +125,10 @@
 <div class="resumen">
 <h2 style="margin: 0; font-size: 26px">Tu cuadro</h2>
 <dl id="c-resumen" class="num"></dl>
-<p style="margin: 0; font-size: 14px; color: #45404D">Precio: te lo confirmamos por WhatsApp según medida, material y acabado. Pago por transferencia o depósito; tu cuadro está listo en alrededor de una semana a partir del pago.</p>
+<p style="margin: 0; font-size: 14px; color: #4A433D">Precio: te lo confirmamos por WhatsApp según medida, material y acabado. Pago por transferencia o depósito; tu cuadro está listo en alrededor de una semana a partir del pago.</p>
 <a id="c-wa" class="btn" href="#" target="_blank" rel="noopener">Pedir este cuadro por WhatsApp</a>
 <p id="c-wa-aviso" class="error" aria-live="polite" style="margin: 0"></p>
-<p style="margin: 0; font-size: 13px; color: #5C5664">Tu compra sostiene a la Pastoral Penitenciaria Católica de la Arquidiócesis de Morelia. Al enviar tu pedido aceptas nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a> y los <a href="terminos-de-venta.html">términos de venta</a>.</p>
+<p style="margin: 0; font-size: 13px; color: #615850">Tu compra sostiene a la Pastoral Penitenciaria Católica de la Arquidiócesis de Morelia. Al enviar tu pedido aceptas nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a> y los <a href="terminos-de-venta.html">términos de venta</a>.</p>
 <p style="margin: 0; font-size: 14px"><a href="catalogo.html#preguntas" style="display: inline-block; padding: 12px 0">¿Dudas sobre precio, pago o envío? Preguntas frecuentes</a></p>
 </div>
 </form>
@@ -149,7 +146,7 @@
 </main>
 <footer class="pie">
 <div class="pie__in">
-<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9AE5C">arte</span></strong><div style="font-size: 14px; color: #D9AE5C; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #B3ADBA">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #B3ADBA">© <span id="anio">2026</span> Arquidiócesis de Morelia · Am-arte. Todos los derechos reservados. <a href="terminos-de-venta.html#propiedad-intelectual" style="color: inherit">Propiedad intelectual</a></div></div></div>
+<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-am-arte.webp" width="480" height="480" loading="lazy" alt="Logotipo de Am-arte, arte que inspira" style="height: 112px; width: 112px; border-radius: 50%; background: #FAF6EE; padding: 3px"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9B46A">arte</span></strong><div style="font-size: 14px; color: #D9B46A; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #BDB5A8">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #BDB5A8">© <span id="anio">2026</span> Arquidiócesis de Morelia · Am-arte. Todos los derechos reservados. <a href="terminos-de-venta.html#propiedad-intelectual" style="color: inherit">Propiedad intelectual</a></div></div></div>
 <nav aria-label="Pie de página">
 <a href="catalogo.html">Catálogo</a>
 <a href="arma-tu-cuadro.html">Arma tu cuadro</a>

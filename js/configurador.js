@@ -277,7 +277,7 @@
     MEDIDAS.forEach(function (md) {
       var r = o.ancho / o.alto, L = md.ladoMayor, w = r >= 1 ? L : L * r, h = r >= 1 ? L / r : L;
       var d = document.createElement('div'); d.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:6px';
-      d.innerHTML = '<div style="width:' + Math.round(w * 1.1) + 'px;height:' + Math.round(h * 1.1) + 'px;border-radius:2px;background:' + (md.id === E.medida ? '#1B2A55' : '#D9CFBF') + '"></div><span style="font-size:12px;color:#5C5664">' + esc(md.nombre) + '</span>';
+      d.innerHTML = '<div style="width:' + Math.round(w * 1.1) + 'px;height:' + Math.round(h * 1.1) + 'px;border-radius:2px;background:' + (md.id === E.medida ? '#0B2A4C' : '#D9CFBF') + '"></div><span style="font-size:12px;color:#615850">' + esc(md.nombre) + '</span>';
       esc2.appendChild(d);
     });
 

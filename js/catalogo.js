@@ -37,7 +37,7 @@
       b.type = 'button';
       b.setAttribute('aria-pressed', c === estado.col ? 'true' : 'false');
       b.style.cssText = 'padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 500; cursor: pointer; min-height: 44px; ' +
-        (c === estado.col ? 'background: #1B2A55; color: #FFFFFF; border: 1px solid #1B2A55' : 'background: #FFFFFF; color: #1E1B26; border: 1px solid #CFC5B5');
+        (c === estado.col ? 'background: #0B2A4C; color: #FFFFFF; border: 1px solid #0B2A4C' : 'background: #FFFFFF; color: #332C27; border: 1px solid #D9CBB2');
       b.innerHTML = c + ' <span style="opacity: .7">' + n + '</span>';
       b.addEventListener('click', function () { estado.col = c; estado.limite = PAGINA; guardarURL(); pintarChips(); pintar(); });
       chips.appendChild(b);
@@ -50,18 +50,18 @@
     b.type = 'button';
     b.style.cssText = 'all: unset; cursor: pointer; display: flex; flex-direction: column; gap: 8px; width: 100%';
     var marco = document.createElement('span');
-    marco.style.cssText = 'position: relative; display: block; aspect-ratio: 4 / 5; background: #6B4E2E; box-shadow: inset 0 0 0 2px #B8862F; border-radius: 3px';
+    marco.style.cssText = 'position: relative; display: block; aspect-ratio: 4 / 5; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 14px 24px -20px rgba(51,44,39,.55); border-radius: 3px';
     var img = document.createElement('img');
     img.src = 'img/catalogo/mini/' + o.id + '.webp';
     img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
     img.width = o.ancho; img.height = o.alto;
-    img.style.cssText = 'position: absolute; inset: 7px; width: calc(100% - 14px); height: calc(100% - 14px); object-fit: contain; background: #1E1B26';
+    img.style.cssText = 'position: absolute; inset: 7px; width: calc(100% - 14px); height: calc(100% - 14px); object-fit: contain; background: #332C27';
     marco.appendChild(img);
     var k = document.createElement('span');
-    k.style.cssText = 'font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #8A6420';
+    k.style.cssText = 'font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #8C6118';
     k.textContent = o.clave;
     var t = document.createElement('span');
-    t.style.cssText = "font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; line-height: 1.1; margin-top: -4px";
+    t.style.cssText = "font-family: 'EB Garamond', serif; font-size: 20px; font-weight: 600; line-height: 1.1; margin-top: -4px";
     t.textContent = o.titulo;
     var sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = ', ver ficha';
     b.appendChild(marco); b.appendChild(k); b.appendChild(t); b.appendChild(sr);

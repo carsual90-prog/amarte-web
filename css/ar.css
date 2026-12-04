@@ -1,16 +1,16 @@
 /* Página de prueba: ver el cuadro en la pared con la cámara */
 .ar{max-width:880px;margin:0 auto;padding:32px 20px 72px;display:flex;flex-direction:column;gap:16px}
-.ar__etiqueta{margin:0;font-size:14px;font-weight:600;color:#8A6420}
+.ar__etiqueta{margin:0;font-size:14px;font-weight:600;color:#8C6118}
 .ar h1{margin:0;font-size:clamp(34px,5vw,48px);line-height:1.1}
-.ar__datos{margin:0;color:#45404D;line-height:1.6}
+.ar__datos{margin:0;color:#4A433D;line-height:1.6}
 .ar__visor{width:100%;height:min(70vh,560px);background:linear-gradient(#EFEAE1,#E2DACB);border-radius:20px;--poster-color:transparent}
 .ar__boton{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);white-space:nowrap;box-shadow:0 6px 20px rgba(27,42,85,.25)}
 .ar__en-vivo{position:absolute;top:16px;left:16px;right:16px;padding:12px 16px;border-radius:12px;background:rgba(18,18,30,.78);color:#FFFFFF;text-align:center}
-.ar__estado{margin:0;min-height:1.5em;color:#1B2A55;font-weight:600}
+.ar__estado{margin:0;min-height:1.5em;color:#0B2A4C;font-weight:600}
 .ar__pasos{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;line-height:1.6}
-.ar__nota{margin:0;font-size:14px;color:#5C5664;line-height:1.6}
+.ar__nota{margin:0;font-size:14px;color:#615850;line-height:1.6}
 /* Probar con una foto */
-.pf__paso{display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #E6DFD3;border-radius:18px;padding:18px}
+.pf__paso{display:flex;flex-direction:column;gap:10px;background:#FFFFFF;border:1px solid #E3D8C4;border-radius:18px;padding:18px}
 .pf__paso h2{margin:0;font-size:26px}
 .pf__archivo{align-self:flex-start}
 .pf__modos{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
@@ -18,7 +18,7 @@
 .pf__campos{display:flex;flex-direction:column;gap:8px}
 .pf__campos select,.pf__campos input[type=number]{font:inherit;padding:10px 12px;border:1px solid #CFC6B6;border-radius:10px;background:#FFFFFF;max-width:100%}
 .pf__caja{position:relative;width:100%;border-radius:18px;overflow:hidden;background:linear-gradient(#EFEAE1,#E2DACB);min-height:200px;display:flex;align-items:center;justify-content:center}
-.pf__vacio{margin:0;padding:40px 20px;color:#5C5664;text-align:center}
+.pf__vacio{margin:0;padding:40px 20px;color:#615850;text-align:center}
 .pf__lienzo{display:block;touch-action:none;cursor:grab}
 .pf__acciones{display:flex;flex-wrap:wrap;gap:12px}
 .pf .btn[disabled]{opacity:.5;cursor:not-allowed}
