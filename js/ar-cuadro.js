@@ -3,32 +3,11 @@
    y lo muestra con <model-viewer>: en Android usa WebXR (Chrome) y en iPhone, AR Quick Look.
    No sube nada a ningún servidor: el modelo se crea en el teléfono. */
 (function () {
-  var DATOS = window.CATALOGO || [], MOLDURAS = window.MOLDURAS || [], MLS = window.MARIALUISAS || [];
-  var ANCHOS = window.ANCHOS_MARIALUISA || [6], MEDIDAS = window.MEDIDAS || [];
   var $ = function (id) { return document.getElementById(id); };
-  var porId = function (l, id) { return l.filter(function (x) { return x.id === id; })[0]; };
-  var fmt = function (n) { return (Math.round(n * 10) / 10).toString(); };
-
-  // ---------- Elección (misma dirección que "Arma tu cuadro") ----------
-  var p; try { p = new URLSearchParams(location.search); } catch (e) { p = new URLSearchParams(); }
-  var obra = porId(DATOS, p.get('clave')) || porId(DATOS, 'IMA001') || DATOS[0];
-  var medida = porId(MEDIDAS, p.get('medida')) ? p.get('medida') : (p.get('medida') === 'personal' ? 'personal' : 'mediana');
-  var lado = Number(p.get('lado'));
-  var r = obra.ancho / obra.alto;
-  var L = medida === 'personal' && lado >= 15 && lado <= 150 ? lado : (porId(MEDIDAS, medida) || porId(MEDIDAS, 'mediana')).ladoMayor;
-  if (medida === 'personal' && !(lado >= 15 && lado <= 150)) medida = 'mediana';
-  var imp = r >= 1 ? { w: L, h: L / r } : { w: L * r, h: L };
-  var m = porId(MOLDURAS, p.get('moldura')) || porId(MOLDURAS, 'oro-barroco') || MOLDURAS[0];
-  var mlOk = m.permiteMarialuisa !== false && m.tipo !== 'bastidor' && m.tipo !== 'veneciana';
-  var ml = mlOk && p.get('ml') && p.get('ml') !== 'ninguna' ? porId(MLS, p.get('ml')) : null;
-  var mlCm = ml ? (ANCHOS.indexOf(Number(p.get('mlancho'))) >= 0 ? Number(p.get('mlancho')) : 6) : 0;
-  var marcoCm = m.tipo === 'bastidor' ? 0 : (m.anchoCm || 0);
-  var W = imp.w + 2 * mlCm + 2 * marcoCm, H = imp.h + 2 * mlCm + 2 * marcoCm;
-
+  var EL = window.AMARTE_ELECCION, obra = EL.obra, imp = EL.imp, m = EL.moldura, ml = EL.ml, mlCm = EL.mlCm, marcoCm = EL.marcoCm, W = EL.W, H = EL.H;
   $('ar-titulo').textContent = obra.titulo;
-  $('ar-datos').textContent = obra.clave + ' · ' + fmt(W) + ' × ' + fmt(H) + ' cm en total (impresión de ' + fmt(imp.w) + ' × ' + fmt(imp.h) + ' cm) · ' + m.nombre + (ml ? ', marialuisa ' + ml.nombre.toLowerCase() + ' de ' + fmt(mlCm) + ' cm' : '');
-  var volver = new URLSearchParams(location.search);
-  $('ar-volver').href = 'arma-tu-cuadro.html?' + volver.toString() + '#' + obra.id;
+  $('ar-datos').textContent = EL.descripcion();
+  $('ar-volver').href = EL.volver();
 
   // ---------- Utilidades de imagen ----------
   function cargar(src) {
@@ -46,22 +25,7 @@
     return [s[0] / n / 255, s[1] / n / 255, s[2] / n / 255];
   }
 
-  // Textura de una moldura de perfil (+Marcos): marco con inglete y degradado de su perfil.
-  function texturaPerfil(perfil) {
-    var T = 512, b = 128, c = lienzo(T, T), g = c.getContext('2d');
-    function lado(x0, y0, x1, y1, pts) {
-      var grad = g.createLinearGradient(x0, y0, x1, y1);
-      perfil.forEach(function (col, i) { grad.addColorStop(i / (perfil.length - 1), col); });
-      g.fillStyle = grad; g.beginPath(); g.moveTo(pts[0], pts[1]);
-      for (var i = 2; i < pts.length; i += 2) g.lineTo(pts[i], pts[i + 1]);
-      g.closePath(); g.fill();
-    }
-    lado(0, 0, 0, b, [0, 0, T, 0, T - b, b, b, b]);           // arriba
-    lado(0, T, 0, T - b, [0, T, T, T, T - b, T - b, b, T - b]); // abajo
-    lado(0, 0, b, 0, [0, 0, b, b, b, T - b, 0, T]);            // izquierda
-    lado(T, 0, T - b, 0, [T, 0, T - b, b, T - b, T - b, T, T]); // derecha
-    return { canvas: c, corte: [b, b, b, b] };
-  }
+  var texturaPerfil = EL.texturaPerfil;
 
   // ---------- Geometría ----------
   var cm = 0.01;

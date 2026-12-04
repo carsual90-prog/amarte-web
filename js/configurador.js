@@ -317,7 +317,7 @@
     ponValor('s-ml', ml ? ml.nombre + ', ' + fmt(mlCm) + ' cm' : 'Sin marialuisa');
     ponValor('s-pared', (porId(PAREDES, E.pared) || {}).nombre || '');
     if (E.medida === 'personal' && !valida) { var dm = $('d-medida'); if (dm) dm.open = true; }
-    var enlaceAR = $('c-ar'); if (enlaceAR) enlaceAR.href = 'prueba-ar.html?' + q.toString();
+    var enlaceAR = $('c-ar'); if (enlaceAR) enlaceAR.href = 'prueba-ar.html?' + q.toString(); var enlaceFoto = $('c-foto'); if (enlaceFoto) enlaceFoto.href = 'pared-foto.html?' + q.toString();
     $('mini-total').textContent = total;
     if (flotante.open) llenarFlotante();
   }

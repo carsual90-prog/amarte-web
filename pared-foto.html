@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-src 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probar con una foto de mi pared · Am-arte</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Toma una foto de tu pared y mira el cuadro que armaste encima, a escala real.">
+<meta name="theme-color" content="#1B2A55">
+<link rel="icon" href="img/sitio/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fuentes.css">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/ar.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="cab">
+<div class="cab__in">
+<a class="marca" href="index.html">
+<span class="marca__a" aria-hidden="true">A</span>
+<span class="marca__t"><strong class="marca__n" translate="no">Am-<span>arte</span></strong><span class="marca__l">Arte que inspira</span></span><span class="sr-only">, ir al inicio</span>
+</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A55" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="menu" class="menu" aria-label="Principal">
+<a href="index.html#causa">La causa</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="arma-tu-cuadro.html" aria-current="page">Arma tu cuadro</a>
+<a href="index.html#participa">Colabora</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="index.html#contacto">Contacto</a>
+<a class="cab__cta" href="index.html#contacto">Pedir una imagen</a>
+</nav>
+</div>
+</header>
+<main id="contenido" class="ar pf">
+<p class="ar__etiqueta">Prueba · foto de tu pared</p>
+<h1 id="pf-titulo">Probar con una foto de mi pared</h1>
+<p id="pf-datos" class="ar__datos"></p>
+
+<div class="pf__paso">
+<h2>1. Toma o elige una foto de tu pared</h2>
+<p class="ar__nota">Tómala de frente, a la altura de tus ojos. Si puedes, pega en la pared una hoja tamaño carta o deja a la vista algo cuya medida conozcas: así el cuadro sale a escala exacta.</p>
+<label class="btn pf__archivo" for="pf-archivo">Tomar o elegir una foto</label>
+<input id="pf-archivo" class="sr-only" type="file" accept="image/*">
+</div>
+
+<div id="pf-pasos2" class="pf__paso" hidden>
+<h2>2. Indica una medida</h2>
+<fieldset class="pf__modos">
+<legend class="sr-only">Cómo medir</legend>
+<label><input type="radio" name="pf-modo" value="ref" checked> Algo de medida conocida en la foto</label>
+<label><input type="radio" name="pf-modo" value="pared"> El ancho de la pared que se ve</label>
+</fieldset>
+<div id="pf-caja-ref" class="pf__campos">
+<p class="ar__nota">Arrastra los dos círculos amarillos a los extremos de esa cosa y dinos cuánto mide.</p>
+<label for="pf-ref">Mi referencia es</label>
+<select id="pf-ref">
+<option value="27.94">Una hoja carta, a lo largo (27.9 cm)</option>
+<option value="21.59">Una hoja carta, a lo ancho (21.6 cm)</option>
+<option value="otra">Otra cosa (escribo la medida)</option>
+</select>
+<span id="pf-ref-otra" hidden><label for="pf-ref-cm">Mide (cm)</label> <input id="pf-ref-cm" type="number" inputmode="decimal" min="1" step="0.5" placeholder="Ej. 90"></span>
+<label class="pf__guia"><input id="pf-guia" type="checkbox" checked> Mostrar la línea de medida</label>
+</div>
+<div id="pf-caja-pared" class="pf__campos" hidden>
+<p class="ar__nota">Mide de lado a lado lo que alcanza a verse de la pared en la foto. Es menos exacto que una referencia.</p>
+<label for="pf-pared">Ancho visible de la pared (cm)</label>
+<input id="pf-pared" type="number" inputmode="decimal" min="20" step="1" placeholder="Ej. 300">
+</div>
+</div>
+
+<div id="pf-caja" class="pf__caja">
+<p id="pf-vacio" class="pf__vacio">Aquí aparecerá tu pared con el cuadro.</p>
+<canvas id="pf-lienzo" class="pf__lienzo" hidden aria-label="Tu pared con el cuadro elegido. Arrastra el cuadro para moverlo."></canvas>
+</div>
+<p id="pf-estado" class="ar__estado" role="status" aria-live="polite"></p>
+<div class="pf__acciones">
+<button id="pf-guardar" class="btn" type="button" disabled>Guardar o compartir la imagen</button>
+<a id="pf-volver" class="btn btn--claro" href="arma-tu-cuadro.html">Volver a Arma tu cuadro</a>
+</div>
+<p class="ar__nota">Tu foto no se sube a ningún lado: todo ocurre en tu teléfono. La vista es aproximada; si la foto está tomada de lado, la escala cambia un poco.</p>
+</main>
+<footer class="pie">
+<div class="pie__in">
+<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'Cormorant Garamond', 'Cormorant respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9AE5C">arte</span></strong><div style="font-size: 14px; color: #D9AE5C; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #B3ADBA">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #B3ADBA">© <span id="anio">2026</span> Arquidiócesis de Morelia · Am-arte. Todos los derechos reservados. <a href="terminos-de-venta.html#propiedad-intelectual" style="color: inherit">Propiedad intelectual</a></div></div></div>
+<nav aria-label="Pie de página">
+<a href="catalogo.html">Catálogo</a>
+<a href="arma-tu-cuadro.html">Arma tu cuadro</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+<a href="terminos-de-venta.html">Términos de venta</a>
+<a href="https://www.facebook.com/profile.php?id=61564878685552" rel="noopener" target="_blank">Facebook Am-arte</a>
+<a href="https://www.facebook.com/profile.php?id=61573542753715" rel="noopener" target="_blank">Facebook Pastoral</a>
+<a href="https://wa.me/524433285677" data-wa="Hola, quisiera información de Am-arte.">WhatsApp</a>
+</nav>
+</div>
+</footer>
+<script src="js/catalogo-datos.js"></script>
+<script src="js/molduras.js"></script>
+<script src="js/sitio.js"></script>
+<script src="js/eleccion.js"></script>
+<script src="js/pared-foto.js"></script>
+</body>
+</html>

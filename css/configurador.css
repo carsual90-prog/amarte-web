@@ -86,3 +86,4 @@
 .grupo-mold__n{margin-left:auto;font-weight:400;font-size:14px;color:#5C5664}
 .grupo-mold>.opciones-col{padding:0 0 14px}
 @media (prefers-reduced-motion:reduce){.paso>summary::after,.grupo-mold>summary::after{transition:none}}
+.cfg__pared-ops{display:flex;flex-wrap:wrap;gap:10px}.cfg__pared-ops .cfg__ar{margin-top:0}
