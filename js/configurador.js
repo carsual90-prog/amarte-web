@@ -3,8 +3,8 @@
   'use strict';
   var DATOS = window.CATALOGO || [], MOLDURAS = window.MOLDURAS || [], MLS = window.MARIALUISAS || [];
   var ANCHOS = window.ANCHOS_MARIALUISA || [6], MEDIDAS = window.MEDIDAS || [];
-  var LADO_MIN = 15, LADO_MAX = 150;
-  var ANCHO_IMPRESORA = 120; // nuestra impresora imprime hasta 120 cm de ancho (el largo no tiene límite práctico)
+  var LADO_MIN = 15, LADO_MAX = 1000; // 1000 cm solo evita errores de dedo: el límite real es el ancho de la impresora
+  var ANCHO_IMPRESORA = 120; // nuestra impresora imprime hasta 120 cm de ancho; el largo solo lo limita la proporción de la imagen
   var MATERIALES = [
     { id: 'canvas', nombre: 'Tela canvas', detalle: 'Textura de óleo sobre lienzo' },
     { id: 'vinil', nombre: 'Vinil mate', detalle: 'Más económico' }];
@@ -197,7 +197,7 @@
   function mostrarErrorLado() {
     var input = $('c-lado'), err = $('c-lado-error');
     if (E.medida === 'personal' && E.lado === null) {
-      err.textContent = 'Escribe una medida entre ' + LADO_MIN + ' y ' + LADO_MAX + ' cm.';
+      err.textContent = 'Escribe el lado mayor en centímetros, de ' + LADO_MIN + ' cm en adelante (el lado corto puede llegar a ' + ANCHO_IMPRESORA + ' cm).';
       input.setAttribute('aria-invalid', 'true');
     } else if (excedeImpresora()) {
       err.textContent = 'Con esta imagen el lado corto quedaría de ' + fmt(E.lado * proporcionCorta(E.obra)) + ' cm, y nuestra impresora imprime hasta ' + ANCHO_IMPRESORA + ' cm de ancho. El lado mayor puede ser de hasta ' + fmt(ladoMaximo(E.obra)) + ' cm.';

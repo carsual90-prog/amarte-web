@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arma tu cuadro · Am-arte</title>
 <meta name="description" content="Elige una imagen de arte sacro, su medida, la moldura y la marialuisa, y mira cómo queda tu cuadro antes de pedirlo.">
 <meta name="theme-color" content="#0B2A4C">
 <!-- Cuando exista el dominio definitivo, cambia TU-DOMINIO en canonical, og:url y og:image (deben ser direcciones absolutas). -->
-<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://carsual90-prog.github.io/amarte-web/arma-tu-cuadro.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_MX">
@@ -85,8 +85,8 @@
 <fieldset>
 <legend class="sr-only">2. Medida</legend>
 <div id="c-medidas" class="opciones-fila"></div>
-<div id="c-personal" class="campo" hidden><label for="c-lado">Lado mayor en centímetros (de 15 a 150; el lado corto, hasta 120)</label>
-<input id="c-lado" type="number" inputmode="decimal" min="15" max="150" step="0.5" value="60" aria-describedby="c-lado-error">
+<div id="c-personal" class="campo" hidden><label for="c-lado">Lado mayor en centímetros (desde 15; el lado corto puede llegar a 120)</label>
+<input id="c-lado" type="number" inputmode="decimal" min="15" max="1000" step="0.5" value="60" aria-describedby="c-lado-error">
 <span id="c-lado-error" class="error" aria-live="polite"></span></div>
 <p id="c-impresion" class="nota num"></p>
 </fieldset>
