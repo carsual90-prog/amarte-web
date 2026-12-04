@@ -13,7 +13,7 @@
 @font-face{font-family:'EB Garamond';src:url(fuentes/eb-garamond-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(fuentes/source-sans-3-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Source Sans 3';src:url(fuentes/source-sans-3-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
-:root{--guinda:#633341;--guinda-osc:#4A2531;--azul:#14305F;--azul-cielo:#568BDD;--azul-tenue:#E9EDF5;--oro:#A8741F;--oro-claro:#D9B46A;--pergamino:#FAF7F0;--marfil:#F2EADB;--tinta:#332C27;--gris:#615850}
+:root{--guinda:#633341;--guinda-osc:#4A2531;--azul:#0B2A4C;--azul-cielo:#568BDD;--azul-tenue:#E9EDF5;--oro:#A8741F;--oro-claro:#D9B46A;--pergamino:#FAF7F0;--marfil:#F2EADB;--tinta:#332C27;--gris:#615850}
 *{box-sizing:border-box}
 body{margin:0;background:var(--pergamino);color:var(--tinta);font:20px/1.7 'EB Garamond',Georgia,serif}
 a{color:var(--guinda)}
@@ -22,7 +22,7 @@ a{color:var(--guinda)}
 .cab{border-bottom:3px double var(--oro-claro);background:var(--pergamino);position:sticky;top:0;z-index:5}
 .cab__in{max-width:1180px;margin:0 auto;padding:12px clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:16px}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta)}
-.marca__a{width:54px;height:54px;flex:none;display:block}.marca__a text{font:italic 500 60px 'EB Garamond',serif;fill:var(--azul)}
+.marca__a{height:58px;width:auto;flex:none;display:block}
 .marca__n{display:block;font:italic 500 28px/1 'EB Garamond',serif;color:var(--azul)}.marca__n span{color:var(--oro)}
 .marca__l{display:block;font:600 11px/1.4 'Source Sans 3',sans-serif;letter-spacing:.14em;color:var(--gris);margin-top:3px}
 .nav{display:flex;align-items:center;gap:24px;font:600 15px 'Source Sans 3',sans-serif}
@@ -77,14 +77,14 @@ a{color:var(--guinda)}
 .colabora article:first-child{grid-column:1/-1;background:var(--marfil);border:0;padding:26px;border-radius:4px}
 .colabora article:first-child .ico{background:#fff}
 .pie{border-top:3px double var(--oro-claro);font:14px 'Source Sans 3',sans-serif;color:var(--gris);text-align:center;padding:36px 20px 56px}
-.pie img{width:64px;height:auto;display:block;margin:0 auto 10px}
+.pie__logos{display:flex;justify-content:center;align-items:center;gap:28px;margin-bottom:14px}.pie__logos img{height:auto;display:block}.pie__am{width:150px}.pie__pp{width:72px}
 
 </style>
 </head>
 <body>
 <div class="aviso-prueba">Propuesta B2 de 3 · Editorial guinda, azul marino y oro. La síntesis elegida: B con los símbolos de C, el azul marino y oro del logo Am-arte y el marco de A. <a href="index.html">Ver las tres</a></div>
 <header class="cab"><div class="cab__in">
-<a class="marca" href="../index.html"><svg class="marca__a" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="mo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6C077"/><stop offset=".5" stop-color="#A8741F"/><stop offset="1" stop-color="#DDB063"/></linearGradient></defs><circle cx="50" cy="50" r="47" fill="#FBF6EC" stroke="url(#mo)" stroke-width="3"/><circle cx="50" cy="50" r="42.5" fill="none" stroke="url(#mo)" stroke-width=".8"/><text x="50" y="72" text-anchor="middle">A</text><g fill="none" stroke="#14305F" stroke-width="1.5" stroke-linecap="round"><path d="M67 72c7 2 13-2 12-7-1-4-6-4-7-1 0 2 2 3 3 2"/><path d="M27 72c-7 1-11-3-10-8 1-4 6-4 7-1 1 2-1 4-3 3"/></g><path fill="url(#mo)" d="M19 62c15-13 36-21 63-23-21 4-40 13-54 25z"/><circle cx="82" cy="39" r="1.7" fill="#A8741F"/></svg><span><strong class="marca__n">Am-<span>arte</span></strong><span class="marca__l">ARTE QUE INSPIRA</span></span></a>
+<a class="marca" href="../index.html"><img class="marca__a" src="img/marca-a.webp" alt="" width="244" height="192"><span><strong class="marca__n">Am-<span>arte</span></strong><span class="marca__l">ARTE QUE INSPIRA</span></span></a>
 <nav class="nav" aria-label="Principal"><a href="../index.html#causa">La causa</a><a href="../catalogo.html">Catálogo</a><a href="../arma-tu-cuadro.html">Arma tu cuadro</a><a href="../nuestra-pastoral.html">Nuestra pastoral</a><a class="nav__cta" href="../index.html#contacto">Pedir una imagen</a></nav>
 <details class="menu"><summary aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="menu__panel" aria-label="Principal (celular)"><a href="../index.html#causa">La causa</a><a href="../catalogo.html">Catálogo</a><a href="../arma-tu-cuadro.html">Arma tu cuadro</a><a href="../nuestra-pastoral.html">Nuestra pastoral</a><a class="nav__cta" href="../index.html#contacto">Pedir una imagen</a></nav></details>
 </div></header>
@@ -116,6 +116,6 @@ a{color:var(--guinda)}
 <article><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#caja"></use></svg><h3>Dona artículos</h3><p>Aseo personal, limpieza y ropa blanca para nuestros hermanos presos.</p><a href="../nuestra-pastoral.html#donativos">Ver la lista</a></article></div>
 </section>
 </main>
-<footer class="pie"><img src="../img/sitio/logo-pastoral.webp" alt="Logotipo de la Pastoral Penitenciaria Católica" width="500" height="500" loading="lazy">Pastoral Penitenciaria Católica · Arquidiócesis de Morelia</footer>
+<footer class="pie"><div class="pie__logos"><img class="pie__am" src="img/logo-am-arte.webp" alt="Logotipo de Am-arte, arte que inspira" width="480" height="480" loading="lazy"><img class="pie__pp" src="../img/sitio/logo-pastoral.webp" alt="Logotipo de la Pastoral Penitenciaria Católica" width="500" height="500" loading="lazy"></div>Pastoral Penitenciaria Católica · Arquidiócesis de Morelia</footer>
 </body>
 </html>
