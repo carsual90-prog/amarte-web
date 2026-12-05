@@ -8,7 +8,10 @@
   var $ = function (id) { return document.getElementById(id); };
   var norm = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
   var params = new URLSearchParams(location.search);
-  var estado = { q: params.get('q') || '', col: params.get('col') || 'Todas', limite: PAGINA };
+  var GUIA = window.GUIA || { intenciones: {}, ocasiones: {} };
+  var estado = { q: params.get('q') || '', col: params.get('col') || 'Todas', int: params.get('int') || '', oca: params.get('oca') || '', limite: PAGINA };
+  if (estado.int && !GUIA.intenciones[estado.int]) estado.int = '';
+  if (estado.oca && !GUIA.ocasiones[estado.oca]) estado.oca = '';
   if (estado.col !== 'Todas' && COLECCIONES.indexOf(estado.col) < 0) estado.col = 'Todas';
 
   var buscar = $('buscar'), chips = $('chips'), rejilla = $('rejilla'), conteo = $('conteo'), mas = $('mas'), vacio = $('vacio');
@@ -18,14 +21,18 @@
     var p = new URLSearchParams();
     if (estado.q) p.set('q', estado.q);
     if (estado.col !== 'Todas') p.set('col', estado.col);
+    if (estado.int) p.set('int', estado.int);
+    if (estado.oca) p.set('oca', estado.oca);
     var qs = p.toString();
     try { history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash); } catch (e) {}
   }
 
   function filtrar() {
     var nq = norm(estado.q.trim());
+    var si = estado.int ? GUIA.intenciones[estado.int] : null, so = estado.oca ? GUIA.ocasiones[estado.oca] : null;
     return DATOS.filter(function (o) {
-      return (estado.col === 'Todas' || o.coleccion === estado.col) && (!nq || norm(o.clave + ' ' + o.titulo).indexOf(nq) >= 0);
+      return (estado.col === 'Todas' || o.coleccion === estado.col) && (!nq || norm(o.clave + ' ' + o.titulo).indexOf(nq) >= 0) &&
+        (!si || si.indexOf(o.id) >= 0) && (!so || so.indexOf(o.id) >= 0);
     });
   }
 
@@ -76,12 +83,29 @@
     var frag = document.createDocumentFragment();
     lista.slice(0, estado.limite).forEach(function (o) { frag.appendChild(tarjeta(o)); });
     rejilla.appendChild(frag);
-    conteo.textContent = lista.length + (lista.length === 1 ? ' imagen' : ' imágenes') + (estado.col === 'Todas' ? '' : ' en ' + estado.col);
+    conteo.textContent = lista.length + (lista.length === 1 ? ' imagen' : ' imágenes') + (estado.col === 'Todas' ? '' : ' en ' + estado.col) +
+      (estado.int ? ' · ' + estado.int : '') + (estado.oca ? ' · ' + estado.oca : '');
     vacio.hidden = lista.length > 0;
     mas.hidden = lista.length <= estado.limite;
   }
 
   var t0;
+  // Guía "Encuentra tu imagen": dos listas, por intención y por espacio u ocasión
+  (function () {
+    var fi = $('f-int'), fo = $('f-oca'), caja = $('guia');
+    if (!fi || !fo || !caja) return;
+    function llenar(sel, grupo, actual) {
+      Object.keys(grupo).forEach(function (k) {
+        var op = document.createElement('option'); op.value = k; op.textContent = k + ' (' + grupo[k].length + ')';
+        if (k === actual) op.selected = true; sel.appendChild(op);
+      });
+    }
+    llenar(fi, GUIA.intenciones, estado.int); llenar(fo, GUIA.ocasiones, estado.oca);
+    if (Object.keys(GUIA.intenciones).length || Object.keys(GUIA.ocasiones).length) caja.hidden = false;
+    function cambio() { estado.int = fi.value; estado.oca = fo.value; estado.limite = PAGINA; guardarURL(); pintar(); }
+    fi.addEventListener('change', cambio); fo.addEventListener('change', cambio);
+  })();
+
   buscar.addEventListener('input', function () {
     clearTimeout(t0);
     t0 = setTimeout(function () { estado.q = buscar.value; estado.limite = PAGINA; guardarURL(); pintar(); }, 120);

@@ -24,8 +24,8 @@
 <link rel="icon" href="img/sitio/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fuentes/eb-garamond-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/fuentes.css?v=26">
-<link rel="stylesheet" href="css/estilos.css?v=26">
+<link rel="stylesheet" href="css/fuentes.css?v=27">
+<link rel="stylesheet" href="css/estilos.css?v=27">
 </head>
 <body>
 <a class="skip" href="#buscar">Saltar al buscador</a>
@@ -51,10 +51,15 @@
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
 <div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
 <h1 style="margin: 0; font-size: clamp(40px, 6vw, 64px); line-height: 1">Encuentra tu imagen</h1>
-<p style="margin: 0; color: #4A433D; line-height: 1.6; font-size: 17px">Busca por nombre o clave. Toca una imagen para verla en grande, pedirla por WhatsApp o verla enmarcada. Si no ves la imagen que buscas, con gusto la incluimos para ti.</p>
+<p style="margin: 0; color: #4A433D; line-height: 1.6; font-size: 17px">Busca por nombre o clave, o elige para qué y para dónde la quieres. Toca una imagen para verla en grande, pedirla por WhatsApp o verla enmarcada. Si no ves la imagen que buscas, con gusto la incluimos para ti.</p>
 </div>
 <div class="campo" style="width: min(100%, 360px)"><label for="buscar">Buscar</label>
 <input id="buscar" type="search" name="buscar" autocomplete="off" spellcheck="false" placeholder="Ej. Guadalupe, San José, IMA021…" style="border-radius: 999px"></div>
+</div>
+<div class="guia" id="guia" hidden>
+<p class="guia__tit">¿No sabes cuál elegir?</p>
+<div class="campo"><label for="f-int">¿Para qué la buscas?</label><select id="f-int"><option value="">Cualquier intención</option></select></div>
+<div class="campo"><label for="f-oca">¿Para dónde o qué ocasión?</label><select id="f-oca"><option value="">Cualquier espacio u ocasión</option></select></div>
 </div>
 <div role="group" aria-label="Colecciones" id="chips" style="display: flex; flex-wrap: wrap; gap: 8px"></div>
 <p id="conteo" aria-live="polite" style="margin: 0; color: #615850; font-size: 14px"></p>
@@ -117,6 +122,7 @@
 </div>
 </footer>
 <script src="js/catalogo-datos.js"></script>
+<script src="js/guia-datos.js"></script>
 <script src="js/sitio.js"></script>
 <script src="js/catalogo.js"></script>
 <script src="js/aviso-carga.js"></script>
