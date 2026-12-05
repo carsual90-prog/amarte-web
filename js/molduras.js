@@ -47,7 +47,7 @@ window.ANCHOS_MARIALUISA = [4, 6, 8];
 /* Medidas estándar: el lado mayor de la impresión. El lado menor se calcula con la proporción de cada imagen,
    para no recortarla ni deformarla. */
 window.MEDIDAS = [
-  { id: 'carta', nombre: 'Carta', ladoMayor: 27.94, referencia: '21.59 × 27.94 cm' },
+  { id: 'carta', nombre: 'Carta', ladoMayor: 27.94, referencia: '21.59 × 27.94 cm', nota: 'Ideal para regalo' },
   { id: 'mediana', nombre: 'Mediana', ladoMayor: 50, referencia: '40 × 50 cm' },
   { id: 'jumbo', nombre: 'Jumbo', ladoMayor: 75, referencia: '60 × 75 cm' }
 ];

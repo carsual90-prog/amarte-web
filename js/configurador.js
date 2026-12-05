@@ -120,7 +120,7 @@
   function pintarMedidas() {
     var box = $('c-medidas'); box.innerHTML = '';
     MEDIDAS.forEach(function (m) {
-      box.appendChild(radio('medida', m.id, E.medida === m.id, '<span>' + esc(m.nombre) + '<small>' + esc(m.referencia) + '</small></span>'));
+      box.appendChild(radio('medida', m.id, E.medida === m.id, '<span>' + esc(m.nombre) + (m.nota ? ' <em class="medida-nota">' + esc(m.nota) + '</em>' : '') + '<small>' + esc(m.referencia) + '</small></span>'));
     });
     box.appendChild(radio('medida', 'personal', E.medida === 'personal', '<span>Personalizada<small>Tú eliges el lado mayor</small></span>'));
   }
