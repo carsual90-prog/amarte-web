@@ -187,3 +187,10 @@ details.mas--centro>.mas__cuerpo{text-align:left}
 .btn,.cab__cta,a[style*="border-radius: 999px"]{transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease}
 .btn:hover,.cab__cta:hover,a[style*="border-radius: 999px"]:hover{transform:translateY(-2px);box-shadow:0 10px 18px -12px rgba(11,42,76,.55)}
 }
+/* Iconos de contacto: WhatsApp, Facebook, correo y ubicación */
+.ico-c{width:1.15em;height:1.15em;flex:none;display:inline-block;vertical-align:-.2em;margin-right:.4em;color:#A8741F}
+.dato-c{display:flex;align-items:center;gap:2px}
+.dato-c>.ico-c{margin-top:0;width:1.25em;height:1.25em}
+.pie .ico-c,.btn .ico-c,.sobre-oscuro .ico-c,.np-oscura .ico-c{color:inherit}
+.pie .ico-c{color:#E0BC70}
+.enlace-mapa{display:inline-block;padding:11px 0}
