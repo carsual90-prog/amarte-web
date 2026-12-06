@@ -55,8 +55,10 @@
     var li = document.createElement('li');
     var b = document.createElement('button');
     b.type = 'button';
+    b.className = 'obra';
     b.style.cssText = 'all: unset; cursor: pointer; display: flex; flex-direction: column; gap: 8px; width: 100%';
     var marco = document.createElement('span');
+    marco.className = 'obra-marco';
     marco.style.cssText = 'position: relative; display: block; aspect-ratio: 4 / 5; background: #FFFFFF; box-shadow: 0 1px 0 #D9B46A, 0 14px 24px -20px rgba(51,44,39,.55); border-radius: 3px';
     var img = document.createElement('img');
     img.src = 'img/catalogo/mini/' + o.id + '.webp';

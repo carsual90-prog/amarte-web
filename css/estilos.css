@@ -173,3 +173,8 @@ details.mas--centro>.mas__cuerpo{text-align:left}
 .guia .campo{flex:1 1 240px}
 .guia select{width:100%;min-height:46px;border-radius:999px;padding:0 16px;border:1px solid #D9CBB2;background:#FFFFFF;font:inherit;color:#332C27}
 .guia[hidden]{display:none}
+/* Obras: al pasar el cursor (solo con ratón) la obra se eleva un poco hacia el frente */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.obra-marco{transition:transform .35s ease,box-shadow .35s ease;backface-visibility:hidden}
+.obra:hover .obra-marco,.obra:focus-visible .obra-marco{transform:translateY(-6px) scale(1.03);box-shadow:0 1px 0 #D9B46A,0 30px 42px -24px rgba(51,44,39,.62)!important}
+}
