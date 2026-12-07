@@ -194,3 +194,8 @@ details.mas--centro>.mas__cuerpo{text-align:left}
 .pie .ico-c,.btn .ico-c,.sobre-oscuro .ico-c,.np-oscura .ico-c{color:inherit}
 .pie .ico-c{color:#E0BC70}
 .enlace-mapa{display:inline-block;padding:11px 0}
+/* Aparición suave al desplazarse (la activa js/sitio.js) */
+.revelar-activo .revelar{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.revelar-activo .revelar.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.revelar-activo .revelar{opacity:1;transform:none;transition:none}}
+@media print{.revelar-activo .revelar{opacity:1!important;transform:none!important}}

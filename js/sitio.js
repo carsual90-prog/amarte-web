@@ -118,3 +118,35 @@ if (window.top !== window.self) {
   var anio = document.getElementById('anio');
   if (anio) anio.textContent = new Date().getFullYear();
 })();
+
+// Aparición suave al desplazarse: los elementos entran con un ligero movimiento hacia arriba, una sola vez.
+// Solo si el navegador lo permite y la persona no pidió reducir el movimiento; sin JavaScript todo se ve normal.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var sel = 'main h2, .obra, .tarjeta-viva, .pasos__lista > li, .orla, .orn--esperanza, .confianza li, .np-tarjeta, .np-col, .np-foto, .np-obra, .np-cita, .lamina';
+  var els = Array.prototype.slice.call(document.querySelectorAll(sel));
+  var alto = window.innerHeight;
+  els = els.filter(function (el) {
+    if (el.closest('.cab')) return false;
+    var r = el.getBoundingClientRect();
+    return !(r.top < alto && r.bottom > 0 && r.height > 0); // lo que ya está a la vista no se anima
+  });
+  if (!els.length) return;
+  document.documentElement.classList.add('revelar-activo');
+  els.forEach(function (el) {
+    var hermanos = el.parentElement ? Array.prototype.filter.call(el.parentElement.children, function (h) { return els.indexOf(h) >= 0; }) : [];
+    var i = hermanos.indexOf(el);
+    if (i > 0) el.style.transitionDelay = Math.min(i, 4) * 90 + 'ms';
+    el.classList.add('revelar');
+  });
+  var obs = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      var el = en.target; obs.unobserve(el);
+      el.classList.add('visto');
+      setTimeout(function () { el.classList.remove('revelar', 'visto'); el.style.transitionDelay = ''; }, 1200);
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+  els.forEach(function (el) { obs.observe(el); });
+})();
