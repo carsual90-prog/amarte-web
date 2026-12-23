@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta B2 · Editorial guinda, azul marino y oro · Am-arte</title>
+<style>
+@font-face{font-family:'EB Garamond';src:url(fuentes/eb-garamond-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fuentes/eb-garamond-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fuentes/eb-garamond-latin-500-italic.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fuentes/eb-garamond-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url(fuentes/source-sans-3-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Source Sans 3';src:url(fuentes/source-sans-3-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+:root{--guinda:#633341;--guinda-osc:#4A2531;--azul:#0B2A4C;--azul-cielo:#568BDD;--azul-tenue:#E9EDF5;--oro:#A8741F;--oro-claro:#D9B46A;--pergamino:#FAF7F0;--marfil:#F2EADB;--tinta:#332C27;--gris:#615850}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pergamino);color:var(--tinta);font:20px/1.7 'EB Garamond',Georgia,serif}
+a{color:var(--guinda)}
+:focus-visible{outline:3px solid var(--azul-cielo);outline-offset:3px}
+.aviso-prueba{font:14px/1.4 'Source Sans 3',sans-serif;background:var(--guinda-osc);color:#F2E6E9;padding:8px 16px;text-align:center}.aviso-prueba a{color:var(--oro-claro)}
+.cab{border-bottom:3px double var(--oro-claro);background:var(--pergamino);position:sticky;top:0;z-index:5}
+.cab__in{max-width:1180px;margin:0 auto;padding:12px clamp(16px,4vw,40px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta)}
+.marca__a{height:58px;width:auto;flex:none;display:block}
+.marca__n{display:block;font:italic 500 28px/1 'EB Garamond',serif;color:var(--azul)}.marca__n span{color:var(--oro)}
+.marca__l{display:block;font:600 11px/1.4 'Source Sans 3',sans-serif;letter-spacing:.14em;color:var(--gris);margin-top:3px}
+.nav{display:flex;align-items:center;gap:24px;font:600 15px 'Source Sans 3',sans-serif}
+.nav a{color:var(--tinta);text-decoration:none}.nav a:hover{color:var(--guinda)}
+.nav .nav__cta{background:var(--guinda);color:#fff;padding:10px 18px;border-radius:999px}
+.menu{display:none}
+@media(max-width:900px){
+  .nav{display:none}
+  .menu{display:block;position:relative}
+  .menu>summary{list-style:none;cursor:pointer;width:46px;height:46px;border:1px solid var(--oro-claro);border-radius:12px;display:flex;align-items:center;justify-content:center;background:#fff}
+  .menu>summary::-webkit-details-marker{display:none}
+  .menu>summary svg{width:22px;height:22px;color:var(--guinda)}
+  .menu__panel{position:absolute;right:0;top:54px;width:min(82vw,300px);background:#fff;border:1px solid var(--oro-claro);border-radius:16px;box-shadow:0 18px 40px -18px rgba(51,44,39,.5);padding:8px;display:flex;flex-direction:column}
+  .menu__panel a{font:600 17px 'Source Sans 3',sans-serif;color:var(--tinta);text-decoration:none;padding:12px 14px;border-radius:10px}
+  .menu__panel a:hover{background:var(--marfil)}
+  .menu__panel .nav__cta{background:var(--guinda);color:#fff;text-align:center;margin-top:6px}
+}
+.heroe{max-width:1180px;margin:0 auto;padding:clamp(36px,6vw,80px) clamp(20px,5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:860px){.heroe{grid-template-columns:1fr}.heroe .lamina{order:-1}}
+.heroe h1{font:italic 400 clamp(38px,5.2vw,64px)/1.08 'EB Garamond',serif;color:var(--guinda);margin:0 0 26px;letter-spacing:-.01em}
+.heroe p{margin:0 0 30px;max-width:30em}
+.heroe p::first-letter{float:left;font:600 84px/1 'EB Garamond',serif;color:var(--guinda);padding:22px 26px 24px;margin:0 14px 0 -6px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 140 140%22%3E %3Cg fill=%22none%22 stroke=%22%23A8741F%22 stroke-linecap=%22round%22%3E %3Cpath stroke-width=%221.6%22 d=%22M18 122C10 96 14 64 30 44S70 14 104 18%22/%3E %3Cpath stroke-width=%221.6%22 d=%22M122 18c8 26 4 58-12 78s-40 30-74 26%22/%3E %3Cpath stroke-width=%221.6%22 d=%22M104 18c14 2 20 12 14 20-5 6-14 4-14-3 0-5 6-6 8-2%22/%3E %3Cpath stroke-width=%221.6%22 d=%22M36 122c-14-2-20-12-14-20 5-6 14-4 14 3 0 5-6 6-8 2%22/%3E %3Cpath stroke-width=%221.2%22 d=%22M30 44c-12-6-22 0-20 10 1 6 9 7 11 2%22/%3E %3Cpath stroke-width=%221.2%22 d=%22M110 96c12 6 22 0 20-10-1-6-9-7-11-2%22/%3E %3Cpath stroke-width=%221.1%22 d=%22M50 30c-2-8 3-14 10-14 1 8-4 13-10 14z%22/%3E %3Cpath stroke-width=%221.1%22 d=%22M90 110c2 8-3 14-10 14-1-8 4-13 10-14z%22/%3E %3Cpath stroke-width=%221.1%22 d=%22M20 80c-8-1-12-7-11-13 8 1 12 7 11 13z%22/%3E %3Cpath stroke-width=%221.1%22 d=%22M120 60c8 1 12 7 11 13-8-1-12-7-11-13z%22/%3E %3C/g%3E %3Cg fill=%22%23A8741F%22%3E%3Ccircle cx=%22112%22 cy=%2234%22 r=%222.6%22/%3E%3Ccircle cx=%2228%22 cy=%22106%22 r=%222.6%22/%3E%3Ccircle cx=%2221%22 cy=%2256%22 r=%222%22/%3E%3Ccircle cx=%22119%22 cy=%2284%22 r=%222%22/%3E%3Cpath d=%22M70 6l3 4-3 4-3-4z%22/%3E%3Cpath d=%22M70 126l3 4-3 4-3-4z%22/%3E%3C/g%3E %3C/svg%3E ") center/100% 100% no-repeat}
+.lamina{margin:8px;padding:clamp(14px,2vw,20px);background:#fff;border:1px solid var(--oro);outline:1px solid var(--oro);outline-offset:6px}
+.lamina img{display:block;width:100%;height:auto}
+.lamina figcaption{font:italic 16px 'EB Garamond',serif;color:var(--gris);text-align:center;margin-top:12px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.btn{font:600 16px 'Source Sans 3',sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 26px;background:var(--guinda);color:#fff;text-decoration:none;border-radius:999px}
+.enlace{font:600 16px 'Source Sans 3',sans-serif;color:var(--azul);text-underline-offset:4px}
+.orla{display:flex;justify-content:center;color:var(--oro)}.orla svg{width:220px;height:28px}
+.seccion{max-width:1080px;margin:0 auto;padding:clamp(44px,6vw,88px) clamp(20px,5vw,56px)}
+.titulo{display:flex;align-items:center;gap:14px;margin:0 0 6px}
+.titulo .ico{width:30px;height:30px;color:var(--oro);flex:none}
+.seccion h2{font:italic 400 clamp(32px,4vw,46px)/1.1 'EB Garamond',serif;color:var(--guinda);margin:0}
+.seccion .entrada{color:var(--gris);margin:0 0 40px;max-width:32em}
+.obras{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,36px)}
+@media(max-width:720px){.obras{grid-template-columns:1fr 1fr}.obras figure:last-child{display:none}}
+.obras figure{margin:0}
+.obras img{display:block;width:100%;height:auto;border:10px solid #fff;box-shadow:0 1px 0 var(--oro-claro),0 18px 30px -22px rgba(51,44,39,.55)}
+.obras figcaption{margin-top:14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:19px}
+.obras small{font:13px 'Source Sans 3',sans-serif;color:var(--gris)}
+.cita{background:var(--azul);color:#F1F5FC;text-align:center;padding:clamp(52px,8vw,96px) 24px}
+.cita .ico{width:42px;height:42px;color:var(--oro-claro)}
+.cita blockquote{margin:16px auto 10px;max-width:22em;font:italic 500 clamp(28px,3.6vw,42px)/1.3 'EB Garamond',serif}
+.cita cite{font:600 15px 'Source Sans 3',sans-serif;font-style:normal;color:#D9B46A}
+.colabora{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,64px)}
+@media(max-width:720px){.colabora{grid-template-columns:1fr}}
+.colabora article{display:grid;grid-template-columns:56px 1fr;gap:4px 18px;padding:22px 0;border-bottom:1px solid #E3D8C4}
+.colabora .ico{grid-row:span 3;width:50px;height:50px;color:var(--azul);background:var(--azul-tenue);border-radius:50%;padding:11px}
+.colabora h3{margin:0;font:600 22px/1.25 'EB Garamond',serif}
+.colabora p{margin:0;font-size:18px;color:var(--gris)}
+.colabora a{font:600 15px 'Source Sans 3',sans-serif;color:var(--guinda)}
+.colabora article:first-child{grid-column:1/-1;background:var(--marfil);border:0;padding:26px;border-radius:4px}
+.colabora article:first-child .ico{background:#fff}
+.pie{border-top:3px double var(--oro-claro);font:14px 'Source Sans 3',sans-serif;color:var(--gris);text-align:center;padding:36px 20px 56px}
+.pie__logos{display:flex;justify-content:center;align-items:center;gap:28px;margin-bottom:14px}.pie__logos img{height:auto;display:block}.pie__am{width:150px}.pie__pp{width:72px}
+
+</style>
+</head>
+<body>
+<div class="aviso-prueba">Propuesta B2 de 3 · Editorial guinda, azul marino y oro. La síntesis elegida: B con los símbolos de C, el azul marino y oro del logo Am-arte y el marco de A. <a href="index.html">Ver las tres</a></div>
+<header class="cab"><div class="cab__in">
+<a class="marca" href="../index.html"><img class="marca__a" src="img/marca-a.webp" alt="" width="244" height="192"><span><strong class="marca__n">Am-<span>arte</span></strong><span class="marca__l">ARTE QUE INSPIRA</span></span></a>
+<nav class="nav" aria-label="Principal"><a href="../index.html#causa">La causa</a><a href="../catalogo.html">Catálogo</a><a href="../arma-tu-cuadro.html">Arma tu cuadro</a><a href="../nuestra-pastoral.html">Nuestra pastoral</a><a class="nav__cta" href="../index.html#contacto">Pedir una imagen</a></nav>
+<details class="menu"><summary aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="menu__panel" aria-label="Principal (celular)"><a href="../index.html#causa">La causa</a><a href="../catalogo.html">Catálogo</a><a href="../arma-tu-cuadro.html">Arma tu cuadro</a><a href="../nuestra-pastoral.html">Nuestra pastoral</a><a class="nav__cta" href="../index.html#contacto">Pedir una imagen</a></nav></details>
+</div></header>
+<main>
+<section class="heroe">
+<div>
+<h1>Una imagen para tu hogar, una esperanza para quien vive en prisión</h1>
+<p>En Am-arte creemos que el arte puede ser una puerta para encontrarnos con Dios. Creamos arte religioso de alta calidad, impreso en tela canvas y enmarcado, para llenar tus espacios de belleza, fe y esperanza.</p>
+<div class="acciones"><a class="btn" href="../catalogo.html">Ver el catálogo</a><a class="enlace" href="../nuestra-pastoral.html">Conocer la causa</a></div>
+</div>
+<figure class="lamina"><img src="../img/catalogo/grande/IMA001.webp" alt="El Hijo de Dios" width="640" height="800"><figcaption>El Hijo de Dios · IMA001</figcaption></figure>
+</section>
+<div class="orla"><svg class="" aria-hidden="true" focusable="false"><use href="iconos.svg#fleuron"></use></svg></div>
+<section class="seccion">
+<div class="titulo"><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#crismon"></use></svg><h2>Colecciones</h2></div>
+<p class="entrada">Jesucristo, la Virgen María, los santos y la Sagrada Familia, en más de 290 imágenes.</p>
+<div class="obras"><figure><img src="../img/catalogo/grande/IMA017.webp" alt="Niño de la Salud" width="640" height="800" loading="lazy"><figcaption><span>Niño de la Salud</span><small>IMA017</small></figcaption></figure>
+<figure><img src="../img/catalogo/grande/IMA018.webp" alt="Virgen María" width="640" height="800" loading="lazy"><figcaption><span>Virgen María</span><small>IMA018</small></figcaption></figure>
+<figure><img src="../img/catalogo/grande/IMA033.webp" alt="San José y Jesús I" width="640" height="800" loading="lazy"><figcaption><span>San José y Jesús I</span><small>IMA033</small></figcaption></figure></div>
+</section>
+<section class="cita"><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#ancla"></use></svg><blockquote>“Estuve en la cárcel y me fueron a ver.”</blockquote><cite>Mt 25,36</cite></section>
+<section class="seccion">
+<div class="titulo"><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#olivo"></use></svg><h2>¿Cómo colaborar?</h2></div>
+<p class="entrada">Hay muchas formas de abrir una puerta de esperanza. Elige la tuya.</p>
+<div class="colabora"><article><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#cuadro"></use></svg><h3>Adquiere una imagen</h3><p>Arte sacro Am-arte para tu hogar, tu parroquia o para regalar.</p><a href="../catalogo.html">Ver catálogo</a></article>
+<article><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#manos-orando"></use></svg><h3>Adopta espiritualmente a un preso</h3><p>“Pidan y se les dará.” Comprométete a orar por quienes más lo necesitan.</p><a href="../nuestra-pastoral.html#oracion">Quiero orar</a></article>
+<article><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#personas"></use></svg><h3>Súmate al equipo</h3><p>Se necesitan más apóstoles de la misericordia de Dios.</p><a href="../nuestra-pastoral.html#agente">Quiero sumarme</a></article>
+<article><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#mano-moneda"></use></svg><h3>Apoya económicamente</h3><p>Tu aportación sostiene la evangelización y la atención a necesidades básicas.</p><a href="../nuestra-pastoral.html#colaborar">Contáctanos</a></article>
+<article><svg class="ico" aria-hidden="true" focusable="false"><use href="iconos.svg#caja"></use></svg><h3>Dona artículos</h3><p>Aseo personal, limpieza y ropa blanca para nuestros hermanos presos.</p><a href="../nuestra-pastoral.html#donativos">Ver la lista</a></article></div>
+</section>
+</main>
+<footer class="pie"><div class="pie__logos"><img class="pie__am" src="img/logo-am-arte.webp" alt="Logotipo de Am-arte, arte que inspira" width="480" height="480" loading="lazy"><img class="pie__pp" src="../img/sitio/logo-pastoral.webp" alt="Logotipo de la Pastoral Penitenciaria Católica" width="500" height="500" loading="lazy"></div>Pastoral Penitenciaria Católica · Arquidiócesis de Morelia</footer>
+</body>
+</html>

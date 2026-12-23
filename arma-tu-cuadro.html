@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'; form-action 'self' https://wa.me https://api.whatsapp.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arma tu cuadro · Am-arte</title>
+<meta name="description" content="Elige una imagen de arte sacro, su medida, la moldura y la marialuisa, y mira cómo queda tu cuadro antes de pedirlo.">
+<meta name="theme-color" content="#0B2A4C">
+<!-- Cuando exista el dominio definitivo, cambia TU-DOMINIO en canonical, og:url y og:image (deben ser direcciones absolutas). -->
+<link rel="canonical" href="https://carsual90-prog.github.io/amarte-web/arma-tu-cuadro.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Am-arte · Arte que inspira">
+<meta property="og:title" content="Arma tu cuadro · Am-arte">
+<meta property="og:description" content="Elige una imagen de arte sacro, su medida, la moldura y la marialuisa, y mira cómo queda tu cuadro antes de pedirlo.">
+<meta property="og:url" content="https://carsual90-prog.github.io/amarte-web/arma-tu-cuadro.html">
+<meta property="og:image" content="https://carsual90-prog.github.io/amarte-web/img/sitio/compartir-am-arte.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/sitio/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="img/sitio/icono-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="img/sitio/icono-180.png">
+<link rel="preload" href="fuentes/eb-garamond-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fuentes.css?v=39">
+<link rel="stylesheet" href="css/estilos.css?v=43">
+<link rel="stylesheet" href="css/asistente.css?v=39">
+<link rel="stylesheet" href="css/configurador.css?v=39">
+</head>
+<body>
+<a class="skip" href="#opciones">Saltar a las opciones</a>
+<header class="cab">
+<div class="cab__in">
+<a class="marca" href="index.html">
+<img class="marca__a" src="img/sitio/marca-a.webp" alt="" width="244" height="192">
+<span class="marca__t"><strong class="marca__n" translate="no">Am-<span>arte</span></strong><span class="marca__l">Arte que inspira</span></span><span class="sr-only">, ir al inicio</span>
+</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B2A4C" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav id="menu" class="menu" aria-label="Principal">
+<a href="index.html#causa">La causa</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="arma-tu-cuadro.html" aria-current="page">Arma tu cuadro</a>
+<a href="index.html#participa">Colabora</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="index.html#contacto">Contacto</a>
+<a class="cab__cta" href="index.html#contacto">Pedir una imagen</a>
+</nav>
+</div>
+</header>
+<main id="contenido" style="max-width: 1280px; margin: 0 auto; padding: 36px 20px 72px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 720px">
+<h1 style="margin: 0; font-size: clamp(40px, 6vw, 64px); line-height: 1">Arma tu cuadro</h1>
+<p style="margin: 0; color: #4A433D; font-size: 17px; line-height: 1.6">Elige la imagen, la medida, la moldura y la marialuisa. La vista previa cambia con cada elección, y al final nos mandas tu cuadro por WhatsApp.</p>
+</div>
+<div id="fallo-configurador" class="fallo-carga" role="alert" hidden><p>No pudimos cargar el configurador. Recarga la página; si el problema sigue, escríbenos y armamos tu cuadro contigo por WhatsApp.</p><a class="btn" href="https://wa.me/524433285677?text=Hola%2C%20no%20pude%20usar%20Arma%20tu%20cuadro%20en%20la%20p%C3%A1gina.%20%C2%BFMe%20ayudan%20a%20armar%20mi%20cuadro%3F" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+<noscript><div class="fallo-carga"><p>Esta sección necesita JavaScript activado en tu navegador. También puedes pedir tu imagen por WhatsApp.</p><a class="btn" href="https://wa.me/524433285677?text=Hola%2C%20no%20pude%20usar%20Arma%20tu%20cuadro%20en%20la%20p%C3%A1gina.%20%C2%BFMe%20ayudan%20a%20armar%20mi%20cuadro%3F">Escribir por WhatsApp</a></div></noscript>
+<div class="cfg">
+<section class="cfg__vista" aria-label="Vista previa">
+<div id="pared" class="pared">
+<div id="capa-marco" class="capa-marco"><span id="piezas" class="piezas" aria-hidden="true" hidden><i></i><i></i><i></i><i></i></span><div id="capa-ml" class="capa-ml"><img id="capa-img" alt="" decoding="async"></div><span id="sombra" class="sombra" aria-hidden="true" hidden></span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; align-items: baseline">
+<p style="margin: 0; font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 26px; font-weight: 600"><span id="v-titulo"></span> <span id="v-clave" style="font-family: 'Source Sans 3', sans-serif; font-size: 14px; font-weight: 600; color: #8C6118"></span></p>
+<p aria-live="polite" class="num" style="margin: 0; color: #4A433D; font-size: 15px">Medida total aproximada: <strong id="v-total"></strong></p>
+</div>
+<div aria-hidden="true" id="escala" style="display: flex; align-items: flex-end; gap: 18px"></div>
+<p style="margin: 0; font-size: 13px; color: #615850">Vista previa ilustrativa. La imagen se muestra completa, sin recortes; la medida de impresión se ajusta a su proporción. El acabado final de cada moldura puede variar ligeramente.</p>
+<div class="cfg__pared-ops"><a id="c-ar" class="btn btn--claro cfg__ar" href="prueba-ar.html">Ver en mi pared con la cámara <span>(prueba)</span></a>
+<a id="c-foto" class="btn btn--claro cfg__ar" href="pared-foto.html">Probar con una foto de mi pared</a></div>
+<p class="cfg__pared-nota"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span><strong>Ver en tu pared funciona desde el celular.</strong> Si estás en la computadora, abre esta página en tu celular: tu combinación se guarda en la dirección, así que puedes enviártela por WhatsApp.</span></p>
+</section>
+
+<form id="opciones" class="cfg__ops" aria-label="Opciones del cuadro">
+<details class="paso" id="d-imagen" open><summary><span class="paso__n">1. Imagen</span><span class="paso__valor" id="s-imagen"></span></summary>
+<fieldset>
+<legend class="sr-only">1. Imagen</legend>
+<div class="campo"><label for="c-buscar">Buscar por nombre o clave</label>
+<input id="c-buscar" type="search" autocomplete="off" spellcheck="false" placeholder="Ej. Guadalupe, IMA017…"></div>
+<div id="c-imagenes" class="miniaturas" role="radiogroup" aria-label="Imágenes"></div>
+<p id="c-nota" aria-live="polite" class="nota"></p>
+</fieldset>
+</details>
+
+<details class="paso" id="d-medida"><summary><span class="paso__n">2. Medida</span><span class="paso__valor" id="s-medida"></span></summary>
+<fieldset>
+<legend class="sr-only">2. Medida</legend>
+<div id="c-medidas" class="opciones-fila"></div>
+<div id="c-personal" class="campo" hidden><label for="c-lado">Lado mayor en centímetros (desde 15; el lado corto puede llegar a 120)</label>
+<input id="c-lado" type="number" inputmode="decimal" min="15" max="1000" step="0.5" value="60" aria-describedby="c-lado-error">
+<span id="c-lado-error" class="error" aria-live="polite"></span></div>
+<p id="c-impresion" class="nota num"></p>
+</fieldset>
+</details>
+
+<details class="paso" id="d-material"><summary><span class="paso__n">3. Material</span><span class="paso__valor" id="s-material"></span></summary>
+<fieldset>
+<legend class="sr-only">3. Material</legend>
+<div id="c-material" class="opciones-fila"></div>
+</fieldset>
+</details>
+
+<details class="paso" id="d-moldura"><summary><span class="paso__n">4. Acabado y moldura</span><span class="paso__valor" id="s-moldura"></span></summary>
+<fieldset>
+<legend class="sr-only">4. Acabado y moldura</legend>
+<div id="c-molduras" class="opciones-col"></div>
+</fieldset>
+</details>
+
+<details class="paso" id="d-ml"><summary><span class="paso__n">5. Marialuisa (opcional)</span><span class="paso__valor" id="s-ml"></span></summary>
+<fieldset id="f-ml">
+<legend class="sr-only">5. Marialuisa (opcional)</legend>
+<div id="c-ml" class="opciones-fila"></div>
+<div id="c-ml-ancho-box" style="margin-top: 12px"><p class="sub">Ancho de la marialuisa</p><div id="c-ml-ancho" class="opciones-fila"></div></div>
+</fieldset>
+</details>
+<p id="c-ml-bloq" class="aviso" hidden>La marialuisa se coloca con moldura. Elige una moldura si la quieres.</p>
+
+<details class="paso" id="d-pared"><summary><span class="paso__n">Color de la pared</span><span class="paso__valor" id="s-pared"></span></summary>
+<fieldset>
+<legend class="sr-only">Color de la pared para la vista previa</legend>
+<div id="c-pared" class="opciones-fila"></div>
+</fieldset>
+</details>
+
+<div class="resumen">
+<h2 style="margin: 0; font-size: 26px">Tu cuadro</h2>
+<dl id="c-resumen" class="num"></dl>
+<p id="c-precio" class="cfg__precio num" aria-live="polite"></p>
+<p style="margin: 0; font-size: 14px; color: #4A433D">El total depende del marco que elijas; te lo confirmamos por WhatsApp. Pago por transferencia o depósito; tu cuadro está listo en alrededor de una semana a partir del pago, con entrega en Morelia.</p>
+<a id="c-wa" class="btn" href="#" target="_blank" rel="noopener">Pedir este cuadro por WhatsApp</a>
+<p id="c-wa-aviso" class="error" aria-live="polite" style="margin: 0"></p>
+<p style="margin: 0; font-size: 13px; color: #615850">Tu compra sostiene a la Pastoral Penitenciaria Católica de la Arquidiócesis de Morelia. Al enviar tu pedido aceptas nuestro <a href="aviso-de-privacidad.html">aviso de privacidad</a> y los <a href="terminos-de-venta.html">términos de venta</a>.</p>
+<p style="margin: 0; font-size: 14px"><a href="catalogo.html#preguntas" style="display: inline-block; padding: 12px 0">¿Dudas sobre precio, pago o entrega? Preguntas frecuentes</a></p>
+</div>
+</form>
+</div>
+<div id="mini" class="mini" hidden>
+<button id="mini-ver" type="button" class="mini__btn" aria-haspopup="dialog"><span id="mini-cuadro" class="mini__cuadro" aria-hidden="true"></span><span class="mini__txt"><strong>Ver mi cuadro</strong><span class="num">Exterior: <span id="mini-total"></span></span></span></button>
+</div>
+<dialog id="vista-flotante" class="vf" aria-labelledby="vf-titulo">
+<div class="vf__in">
+<div class="vf__cab"><h2 id="vf-titulo">Así va tu cuadro</h2><button id="vf-cerrar" type="button" class="vf__cerrar">Seguir eligiendo</button></div>
+<div id="vf-cuadro" class="vf__cuadro"></div>
+<p id="vf-texto" class="nota num"></p>
+</div>
+</dialog>
+</main>
+<footer class="pie">
+<div class="pie__in">
+<div style="max-width: 560px; display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap"><img src="img/sitio/logo-am-arte.webp" width="480" height="480" loading="lazy" alt="Logotipo de Am-arte, arte que inspira" style="height: 112px; width: 112px; border-radius: 50%; background: #FAF6EE; padding: 3px"><img src="img/sitio/logo-pastoral.webp" width="500" height="500" loading="lazy" alt="Logotipo de la Pastoral Penitenciaria Católica" style="height: auto; width: 96px; border-radius: 12px"><div style="flex: 1 1 260px"><strong translate="no" style="font-family: 'EB Garamond', 'Garamond respaldo', serif; font-size: 30px; font-style: italic; color: #FFFFFF">Am-<span style="color: #D9B46A">arte</span></strong><div style="font-size: 14px; color: #D9B46A; margin-bottom: 6px">Arte que inspira, arte con causa</div><div>Pastoral Penitenciaria Católica, Pastoral Social de la Arquidiócesis de Morelia</div><div style="margin-top: 8px; color: #BDB5A8">Tu compra contribuye al sostenimiento de las actividades de la Pastoral Penitenciaria. Respetamos siempre la privacidad de las personas privadas de la libertad.</div><div style="margin-top: 8px; color: #BDB5A8">© <span id="anio">2026</span> Arquidiócesis de Morelia · Am-arte. Todos los derechos reservados. <a href="terminos-de-venta.html#propiedad-intelectual" style="color: inherit">Propiedad intelectual</a></div></div></div>
+<nav aria-label="Pie de página">
+<a href="catalogo.html">Catálogo</a>
+<a href="arma-tu-cuadro.html">Arma tu cuadro</a>
+<a href="nuestra-pastoral.html">Nuestra pastoral</a>
+<a href="actividades.html">Actividades</a>
+<a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+<a href="terminos-de-venta.html">Términos de venta</a>
+<a href="https://www.facebook.com/profile.php?id=61564878685552" rel="noopener" target="_blank"><svg class="ico-c" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M14.5 8h-1.3c-1 0-1.7.7-1.7 1.7V20.5M9.5 12.5h5"/></svg>Facebook Am-arte</a>
+<a href="https://www.facebook.com/profile.php?id=61573542753715" rel="noopener" target="_blank"><svg class="ico-c" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M14.5 8h-1.3c-1 0-1.7.7-1.7 1.7V20.5M9.5 12.5h5"/></svg>Facebook Pastoral</a>
+<a href="https://wa.me/524433285677" data-wa="Hola, quisiera información de Am-arte."><svg class="ico-c" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5l1.2-3.9A8 8 0 1 1 8.6 18.4z"/><path d="M9.2 8.4c.3-.6.8-.6 1-.1l.6 1.4c.1.3 0 .6-.2.8l-.4.4c.5 1 1.4 1.9 2.4 2.4l.4-.4c.2-.2.5-.3.8-.2l1.4.6c.5.2.5.7-.1 1-.8.5-1.8.6-2.8.1a8 8 0 0 1-3.2-3.2c-.5-1-.4-2 .1-2.8z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+</nav>
+</div>
+</footer>
+<script src="js/catalogo-datos.js?v=38"></script>
+<script src="js/molduras.js?v=38"></script>
+<script src="js/sitio.js?v=38"></script>
+<script src="js/asistente.js?v=40"></script>
+<script src="js/configurador.js?v=38"></script>
+<script src="js/aviso-carga.js?v=38"></script>
+
+</body>
+</html>
